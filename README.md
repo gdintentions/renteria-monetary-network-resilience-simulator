@@ -1,5 +1,8 @@
 # Monetary Network Resilience Simulator
 
+**Featured case study: [Governed policy Q&A — SourceGate + Governed RAG + TraceLens](docs/GOVERNED_RAG_CASE_STUDY.md).** Start here for one integrated engineering story, executable synthetic evidence, a frozen external-relevance pilot and published failures. Other projects remain supporting labs and research.
+
+
 > **Renteria AI Systems Portfolio · Scenario Modeling & Resilience**
 
 [![Portfolio](https://img.shields.io/badge/Renteria%20AI%20Systems%20Portfolio-Growing-1f3a5f?style=for-the-badge)](START_HERE.md)

@@ -1,0 +1,221 @@
+{
+  "candidate_k": 10,
+  "code_hashes": {
+    "app/engine.py": "74053a8168db8d5f2491af57c1be393098c9c3328d610ad23d669b90e6620dfc",
+    "docs/evaluations/PRIVACYQA_PILOT_PROTOCOL.md": "77373aa08bb2a288a51bb65179c56850724c35908d9cc5f62ccba81a21ba5925",
+    "scripts/privacyqa_pilot.py": "887ee25289419c1b1065e8975ebf55ea387e120694505e54e064ccd1e3569e84"
+  },
+  "dataset_revision": "5178ff3eaf61cbdaea03d85ff23b676b3fea451f",
+  "dataset_sha256": "3822409246bfc733cdb17bb7bea85a92d906d76dae48763350c3306ee24a924a",
+  "files": {
+    "operator-inputs.json": "5e0a668c0f1d152d5a5daf81810acf12c2f350765b306dad010332bb3ec06461",
+    "sealed-gold.json": "c4e1a09150d0bda9ef4d6feec76f048ba72d02be226fffeff18a405e46541a36"
+  },
+  "k": 3,
+  "schema_version": "1.0",
+  "selected": [
+    {
+      "case_id": "008ae2faa685827293fa6e16854e86fe9e067b2d63ad6c1e07e42bd67ce25ff0",
+      "doc_id": "Viber Messenger _8",
+      "query_id": "Viber Messenger _8_45"
+    },
+    {
+      "case_id": "0194e025bcd409e608856a2b2243c8beef0bda0f8e7a4ca622ad802375b651ca",
+      "doc_id": "Groupon _3",
+      "query_id": "Groupon _3_19"
+    },
+    {
+      "case_id": "02ac182887fa28c4f910cbfb65246227b774dccc2be65197ead4cc4bf72ab5a8",
+      "doc_id": "23andMe _7",
+      "query_id": "23andMe _7_28"
+    },
+    {
+      "case_id": "038fdd111ffcc0e353ab8446f0e487b58201695b9bd487f9ca2c08c673e383d6",
+      "doc_id": "Doodle Jump _4",
+      "query_id": "Doodle Jump _4_34"
+    },
+    {
+      "case_id": "0393b425d0ce5785390a7768d4a71c19f781f251a409353f5036847f322811e1",
+      "doc_id": "TickTick: To Do List with Reminder, Day Planner _6",
+      "query_id": "TickTick: To Do List with Reminder, Day Planner _6_15"
+    },
+    {
+      "case_id": "047245fec3be61402167da04cb693bc27db3f60c166f1d58e43d11f4c5dbe223",
+      "doc_id": "Viber Messenger _8",
+      "query_id": "Viber Messenger _8_31"
+    },
+    {
+      "case_id": "05465763a45b911b62aef306f0dd80e0ad468f6ce13e77c37c5c774628adf2c3",
+      "doc_id": "Keep _2",
+      "query_id": "Keep _2_0"
+    },
+    {
+      "case_id": "069b67dc4ff61cea9df5ae2c558b446a4718ece5ae603491be53abf9dd24607c",
+      "doc_id": "TickTick: To Do List with Reminder, Day Planner _6",
+      "query_id": "TickTick: To Do List with Reminder, Day Planner _6_27"
+    },
+    {
+      "case_id": "070b42d8b3fc32458f9ddf8d3c6ba24545f33915422bfe872859db787a2eae5e",
+      "doc_id": "TickTick: To Do List with Reminder, Day Planner _6",
+      "query_id": "TickTick: To Do List with Reminder, Day Planner _6_20"
+    },
+    {
+      "case_id": "079e81f4226a71a8053fddaf49a4d9e2e2cfcb8c30df7bfd62b45501b83098cb",
+      "doc_id": "Groupon _3",
+      "query_id": "Groupon _3_40"
+    },
+    {
+      "case_id": "082176fed0e2d185b9ca2a2e4f799b0e6d448ae76317a1f7beea6ff814def48f",
+      "doc_id": "23andMe _7",
+      "query_id": "23andMe _7_17"
+    },
+    {
+      "case_id": "0929dff90dac99b673fa13431e214f8570764a6acc134011fb6d17cf3bcca515",
+      "doc_id": "TickTick: To Do List with Reminder, Day Planner _6",
+      "query_id": "TickTick: To Do List with Reminder, Day Planner _6_4"
+    },
+    {
+      "case_id": "0a1177c3fa3f82aab5f7f1e8251bdf4e8cc72b13162ff49c9bff3a0b49cf8a22",
+      "doc_id": "Doodle Jump _4",
+      "query_id": "Doodle Jump _4_21"
+    },
+    {
+      "case_id": "0ae1b8e0e63b07b8c87fbda024fcf7f4ad44df0af5ffd0f8ad8a996a9bcb9e03",
+      "doc_id": "Viber Messenger _8",
+      "query_id": "Viber Messenger _8_41"
+    },
+    {
+      "case_id": "0b0da29af669a9f59deb157b44f1990e0ad0b5d45db40a189b97b2ee8b77f46f",
+      "doc_id": "Viber Messenger _8",
+      "query_id": "Viber Messenger _8_38"
+    },
+    {
+      "case_id": "0bf934e9ff42038817adc1d81429bfe744b852b132e62f6eccdd5de77f3223d7",
+      "doc_id": "23andMe _7",
+      "query_id": "23andMe _7_35"
+    },
+    {
+      "case_id": "0d1a662c87cd7295a778696088db21ef9c1376716eb6db1d831cbb5966ed300e",
+      "doc_id": "Keep _2",
+      "query_id": "Keep _2_28"
+    },
+    {
+      "case_id": "0d202d579de1bd19704c420f6a055c53bd5d0a3edf751ba3787ca023de93aace",
+      "doc_id": "TickTick: To Do List with Reminder, Day Planner _6",
+      "query_id": "TickTick: To Do List with Reminder, Day Planner _6_14"
+    },
+    {
+      "case_id": "0e7a4e3f0dcf4273a630cca992bdcdfac729abfc23725c862231c93aba472eaa",
+      "doc_id": "23andMe _7",
+      "query_id": "23andMe _7_37"
+    },
+    {
+      "case_id": "0eba54d865730aacced44e27eaece90ab62bfd7e629294f7ce2914595b7fe478",
+      "doc_id": "Viber Messenger _8",
+      "query_id": "Viber Messenger _8_6"
+    },
+    {
+      "case_id": "0f26bee307bab5697289b2b6f24b4504589c12043235c91feb5c47a7d5bfa997",
+      "doc_id": "Groupon _3",
+      "query_id": "Groupon _3_5"
+    },
+    {
+      "case_id": "11ffc37b12b861c1d717a864f97227a2094b12a56675150323bbb9554e95de3e",
+      "doc_id": "Keep _2",
+      "query_id": "Keep _2_13"
+    },
+    {
+      "case_id": "1376b1748e689689801c8cbfc28279804fcbdc6df63ef6b10d314d249afe3d0f",
+      "doc_id": "Wordscapes _5",
+      "query_id": "Wordscapes _5_1"
+    },
+    {
+      "case_id": "13d43b3d2924f89cd8e474a0994a82074e2d5efa8b3d4e2c516f3998c9f4ed88",
+      "doc_id": "Groupon _3",
+      "query_id": "Groupon _3_15"
+    },
+    {
+      "case_id": "1425c89462167d32872c8bb6df70b1186bbe02a6b443a9f1de316c726bd42062",
+      "doc_id": "Fiverr _1",
+      "query_id": "Fiverr _1_28"
+    },
+    {
+      "case_id": "157b2b773cfad28b2502a28476450231e838f49c5ba606be282778be9b8687c7",
+      "doc_id": "Fiverr _1",
+      "query_id": "Fiverr _1_34"
+    },
+    {
+      "case_id": "1640981daab67c4e991fc8ab6389c843192ead32ea7bfbe3a82665ecd7a522f0",
+      "doc_id": "Wordscapes _5",
+      "query_id": "Wordscapes _5_15"
+    },
+    {
+      "case_id": "16ab57eaeb79153df841f73b3234e95a65996f723b80748d3e62dc4f264aac44",
+      "doc_id": "Keep _2",
+      "query_id": "Keep _2_18"
+    },
+    {
+      "case_id": "1720bb4d7eedfa3f5b823b79375d0334d7e8a33afdc2d25e3a69dbbcb284d819",
+      "doc_id": "23andMe _7",
+      "query_id": "23andMe _7_49"
+    },
+    {
+      "case_id": "18788969649dafbad9a18cb446d77c6b52c7f184dc7b2ece25a5c27ecc936fd2",
+      "doc_id": "Wordscapes _5",
+      "query_id": "Wordscapes _5_32"
+    },
+    {
+      "case_id": "1910ece24c5891df110b5377036f1afc2f43be209b812ac384acee9ea4f90609",
+      "doc_id": "Keep _2",
+      "query_id": "Keep _2_15"
+    },
+    {
+      "case_id": "1997ae5a3f0fda6eea83bdeddb34d41d4e05831d253e5e8e0cbf2817df1d389d",
+      "doc_id": "Wordscapes _5",
+      "query_id": "Wordscapes _5_43"
+    },
+    {
+      "case_id": "19ace08e3d34c9b4edb66f073af5f2e300e4e5c241ed73ce666422bb33eaf694",
+      "doc_id": "23andMe _7",
+      "query_id": "23andMe _7_40"
+    },
+    {
+      "case_id": "19aedb24c8ded63446df1e4d9f750242ed967ef13459f048f7248b1f14c5e233",
+      "doc_id": "Groupon _3",
+      "query_id": "Groupon _3_26"
+    },
+    {
+      "case_id": "1a31d2c67700293a3c7c678db38d46aa4382199be3893af65c7ec2723c3e4c63",
+      "doc_id": "Groupon _3",
+      "query_id": "Groupon _3_35"
+    },
+    {
+      "case_id": "1a76d48207d3c01cba82352f86aae91d2b3d1cd1918d6c733ddbdacd5f10b2a5",
+      "doc_id": "23andMe _7",
+      "query_id": "23andMe _7_38"
+    },
+    {
+      "case_id": "1a8a9f713e77019f16ba9cd0682cdf9fb74cfe2f7a33206ac9a0d4127e2bd56e",
+      "doc_id": "TickTick: To Do List with Reminder, Day Planner _6",
+      "query_id": "TickTick: To Do List with Reminder, Day Planner _6_35"
+    },
+    {
+      "case_id": "1ac97aef03422b366f834639992b66c0cb9419fa951bd0a4829afd422eb980e4",
+      "doc_id": "Wordscapes _5",
+      "query_id": "Wordscapes _5_16"
+    },
+    {
+      "case_id": "1baf66fb0d77df0881aa77a56912133c8616b9055ef44838667d03c7444b0d18",
+      "doc_id": "Wordscapes _5",
+      "query_id": "Wordscapes _5_29"
+    },
+    {
+      "case_id": "1c511314ba5f250b1ee6c4e2eab49db70a0d1b2cfc170568b85d6166844b3969",
+      "doc_id": "Keep _2",
+      "query_id": "Keep _2_17"
+    }
+  ],
+  "selection_rule": "first 40 SHA256(compact JSON [DocID,QueryID]); tie by pair",
+  "status": "FROZEN_BEFORE_ENGINE_EXECUTION",
+  "universe_questions": 400
+}

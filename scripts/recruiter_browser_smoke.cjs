@@ -1,7 +1,7 @@
 const {chromium}=require("playwright");
 const http=require("node:http"),fs=require("node:fs"),path=require("node:path"),assert=require("node:assert/strict");
 const root=path.resolve(__dirname,"../hosted_demo");
-const files=new Set(["index.html","app.js","rag-demo.js","styles.css"]);
+const files=new Set(["index.html","governed-rag-case-study.html","app.js","rag-demo.js","styles.css"]);
 const server=http.createServer((req,res)=>{
  const file=new URL(req.url,"http://localhost").pathname.slice(1)||"index.html";
  if(!files.has(file)){res.writeHead(404);return res.end();}
@@ -68,6 +68,19 @@ const server=http.createServer((req,res)=>{
   await page.locator('#sim-seed').fill('42');await page.locator('#sim-run').click();
   assert.equal(await page.locator('#sim-error').innerText(),'');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.goto("http://127.0.0.1:"+server.address().port+"/#home");
+  assert.match(await page.locator('#flagship-title').innerText(),/Governed policy/);
+  await page.getByRole('link',{name:'Read the integrated case study →',exact:true}).click();
+  assert.match(await page.title(),/Governed policy/);
+  assert.match(await page.locator('main').innerText(),/26 \/ 117/);
+  assert.match(await page.locator('main').innerText(),/0 \/ 4/);
+  assert.match(await page.locator('main').innerText(),/judgments remain pending/);
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.screenshot({path:"/tmp/rag-case-study-mobile.png",fullPage:true});
+  await page.setViewportSize({width:1440,height:1000});
+  await page.goto("http://127.0.0.1:"+server.address().port+"/#home");
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.screenshot({path:"/tmp/rag-flagship-desktop.png",fullPage:true});
   assert.deepEqual(errors,[]);
   console.log("PASS: four hosted miniatures; RAG review/export, translation boundaries, keyboard graph inspection, deterministic finite shares and invalid-input withholding.");
  } finally {await browser.close();server.close();}

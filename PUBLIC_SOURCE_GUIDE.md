@@ -1,5 +1,8 @@
 # Public Engineering Portfolio — Recruiter Source Guide
 
+**Featured case study: [Governed policy Q&A — SourceGate + Governed RAG + TraceLens](docs/GOVERNED_RAG_CASE_STUDY.md).** Start here for one integrated engineering story, executable synthetic evidence, a frozen external-relevance pilot and published failures. Other projects remain supporting labs and research.
+
+
 **Public entry point:** [Interactive demo showcase](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/) · [Portfolio map](START_HERE.md) · [Validation matrix](docs/VALIDATION_MATRIX.md).
 
 This is the **public, bounded engineering portfolio**. Recruiters can inspect actual source, run tests and explore browser demos without receiving access to the original private development repositories. The materials are intentionally synthetic and educational; the public source is not a mirror of the private applications.
