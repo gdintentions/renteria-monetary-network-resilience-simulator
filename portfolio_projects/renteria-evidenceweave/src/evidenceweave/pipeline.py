@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from collections import Counter
+import json
 
 from .graph import ClaimGraph
 from .models import Answer, Claim, EvidenceBlock, Modality, Source
@@ -12,6 +13,31 @@ class EvidenceWeave:
         self.sources: dict[str, Source] = {}
         self.blocks: dict[str, EvidenceBlock] = {}
         self.graph = ClaimGraph()
+
+    @classmethod
+    def from_policy_registry(cls, registry, *, as_of, account_scope, subject):
+        """Build a fresh graph from current source versions and authored claims.
+
+        The caller supplies a shared subject/applicability context. This does not
+        infer policy conditions, extract claims, or resolve source precedence.
+        Rebuild after an update; this object is a snapshot, not a live subscription.
+        """
+        if not isinstance(subject, str) or not 1 <= len(subject.strip()) <= 200:
+            raise ValueError("an explicit bounded claim subject is required")
+        engine = cls()
+        engine.lifecycle_snapshot = registry.snapshot_id(as_of=as_of, account_scope=account_scope)
+        for event in registry.active(as_of=as_of, account_scope=account_scope):
+            key = event.document_key
+            engine.add_source(Source(key, f"{event.source_id} version {event.version}",
+                                     version=event.version))
+            block_id = f"{key}:policy"
+            engine.add_block(EvidenceBlock(block_id, key, Modality.text, event.text))
+            for predicate, value in event.claims.items():
+                if value is None or (isinstance(value, str) and not value.strip()):
+                    continue
+                rendered = value if isinstance(value, str) else json.dumps(value, sort_keys=True)
+                engine.add_claim(Claim(f"{key}:{predicate}", subject, predicate, rendered, [block_id]))
+        return engine
 
     def add_source(self, source: Source) -> None:
         if source.source_id in self.sources or len(self.sources) >= 1000:

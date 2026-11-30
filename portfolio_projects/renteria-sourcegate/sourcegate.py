@@ -14,10 +14,13 @@ class Evidence:
     expires: str
     claims: dict
     origin: str = "kb"
+    source_id: str | None = None
+    source_version: int | None = None
 
 def run(
     question, required_claims, retrieve, grade, search, *,
     allowed_hosts, today=None, web_allowed=False, search_missing=None,
+    source_registry=None, as_of=None, account_scope=None,
 ):
     """Adapters are injected. Grades are claims of support, not ground truth.
 
@@ -34,8 +37,11 @@ def run(
     if type(web_allowed) is not bool:raise ValueError("web_allowed must be boolean")
     if search_missing is not None and not callable(search_missing):
         raise ValueError("search_missing must be callable")
+    if source_registry is not None and (as_of is None or account_scope is None):
+        raise ValueError("version admission requires an explicit time and trusted account scope")
     events=[];rejected=[];seen=set()
     correction = {}
+    lifecycle = {"as_of": as_of, "checks": []} if source_registry is not None else None
     def filter_sources(items, expected_origin=None):
         valid=[]
         for index, doc in enumerate(items):
@@ -57,6 +63,23 @@ def run(
                 or not doc.text.strip()
             ):
                 rejected.append(doc.id);continue
+            if source_registry is not None:
+                if doc.source_id is None or doc.source_version is None:
+                    assessment = {"eligible": False, "reason": "missing_source_version"}
+                else:
+                    assessment = source_registry.assess(doc.source_id, doc.source_version,
+                        as_of=as_of, account_scope=account_scope)
+                    if assessment["eligible"]:
+                        current = source_registry.current(doc.source_id, as_of=as_of)
+                        if doc.text not in current.text or any(
+                            key not in current.claims or current.claims[key] != value
+                            for key, value in doc.claims.items()
+                        ):
+                            assessment = {"eligible": False, "reason": "unbound_evidence"}
+                lifecycle["checks"].append({"id": doc.id, "source_id": doc.source_id,
+                    "version": doc.source_version, **assessment})
+                if not assessment["eligible"]:
+                    rejected.append(doc.id);continue
             valid.append(doc)
         return valid
     def assessed(items):
@@ -102,10 +125,13 @@ def run(
             evidence+=assessed(filter_sources(search(question)))
     except Exception as exc:
         return {"status":"NEEDS_REVIEW","reason":"ADAPTER_OR_SCHEMA_FAILURE", "error_type":type(exc).__name__,"events":events,"answer":None,
+                **({"lifecycle": lifecycle} if lifecycle is not None else {}),
                 **({"correction": correction} if correction else {})}
     conflicts = conflicting_claims(evidence)
     missing=sorted(set(required_claims)-covered(evidence))
     trace = {"correction": correction} if correction else {}
+    if lifecycle is not None:
+        trace["lifecycle"] = lifecycle
     if conflicts or missing:
         return {"status":"NEEDS_REVIEW","reason":"CONFLICT" if conflicts else "MISSING_EVIDENCE",
                 "conflicts":conflicts,"missing":missing,"rejected_ids":rejected,"events":events,"answer":None, **trace}

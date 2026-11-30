@@ -78,3 +78,18 @@ The hosted runtime and bundled Python are rebuilt and tested before Pages deploy
 
 The v0.2.0 scope is a complete, inspectable synthetic portfolio demonstration.
 Independent real-world labels, live providers and production acceptance remain separate gates.
+
+
+## Source version admission November 29 2026
+
+The [source lifecycle tutorial](../../docs/SOURCE_LIFECYCLE_TUTORIAL.md) adds an
+opt-in registry check to `run`. Supply `source_registry`, `as_of`, trusted
+`account_scope`, and source ID/version fields on each Evidence record. The gate
+rejects superseded, withdrawn, unapproved, expired or unbound evidence even when
+its original expiry date is still in the future. Existing callers retain the
+unversioned path. This mechanical check does not independently validate claims.
+
+Run `python -m scripts.source_lifecycle_demo` from the repository root for the
+shared 17-check synthetic walkthrough. Local verification passed 63 affected
+project and lifecycle tests. Earlier evidence and remaining acceptance gates are
+unchanged.

@@ -116,3 +116,18 @@ The result is revealing: the current exact subject/predicate graph rule is highl
 
 **What the failures tell us to build next:** distinguish legitimate multi-valued relations from mutually exclusive facts, add relation/entity normalization, add multi-hop conflict reasoning, then add a separate text-level contradiction layer.
 
+
+
+## Current policy snapshots November 29 2026
+
+The [source lifecycle tutorial](../../docs/SOURCE_LIFECYCLE_TUTORIAL.md) adds
+`EvidenceWeave.from_policy_registry`. It builds a fresh graph from eligible
+source versions and authored claims under an explicit shared subject. Rebuilding
+after a revision removes historical versions from current conflict comparisons.
+Disagreements between distinct current sources remain visible. Rebuild at every
+new query/cutoff; this constructor is a snapshot, not a live subscription or
+authority resolver. Published external evaluation results remain unchanged.
+
+The shared local walkthrough passed 17 synthetic checks, and 63 affected project
+and lifecycle tests passed on Python 3.12.14. Read the tutorial for evidence and
+limits.

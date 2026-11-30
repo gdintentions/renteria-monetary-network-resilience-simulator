@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "generated_at_utc": "2026-11-30T04:35:55.317458+00:00",
+  "source_revision": null,
+  "python": "3.12.14",
+  "scope": "Developer-authored fictional policies and deterministic adapters; no live model, authentication, delivery, or independent policy validation.",
+  "model_calls": 0,
+  "checks": [
+    {
+      "id": "sourcegate_current_v1",
+      "expected": "CITED_EXTRACTS",
+      "observed": "CITED_EXTRACTS",
+      "passed": true
+    },
+    {
+      "id": "tracelens_current_binding",
+      "expected": "CURRENT_SELECTED_SOURCES",
+      "observed": "CURRENT_SELECTED_SOURCES",
+      "passed": true
+    },
+    {
+      "id": "jev_current_approval_simulation",
+      "expected": "APPROVAL_SIMULATED",
+      "observed": "APPROVAL_SIMULATED",
+      "passed": true
+    },
+    {
+      "id": "sourcegate_old_version_rejected",
+      "expected": "superseded_version",
+      "observed": "superseded_version",
+      "passed": true
+    },
+    {
+      "id": "sourcegate_current_v2",
+      "expected": "CITED_EXTRACTS",
+      "observed": "CITED_EXTRACTS",
+      "passed": true
+    },
+    {
+      "id": "tracelens_stale_usage_observed",
+      "expected": "INELIGIBLE_SOURCE_USED",
+      "observed": "INELIGIBLE_SOURCE_USED",
+      "passed": true
+    },
+    {
+      "id": "evidenceweave_only_current_claim",
+      "expected": [
+        "40"
+      ],
+      "observed": [
+        "40"
+      ],
+      "passed": true
+    },
+    {
+      "id": "evidenceweave_no_historical_version_conflict",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "id": "jev_stale_preview_held",
+      "expected": "superseded_version",
+      "observed": "superseded_version",
+      "passed": true
+    },
+    {
+      "id": "evidenceweave_current_conflict_retained",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "id": "sourcegate_withdrawn_policy_rejected",
+      "expected": "withdrawn_source",
+      "observed": "withdrawn_source",
+      "passed": true
+    },
+    {
+      "id": "evidenceweave_no_active_evidence",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "id": "jev_withdrawn_preview_held",
+      "expected": "withdrawn_source",
+      "observed": "withdrawn_source",
+      "passed": true
+    },
+    {
+      "id": "jev_new_preview_unavailable",
+      "expected": "POLICY_HELD",
+      "observed": "POLICY_HELD",
+      "passed": true
+    },
+    {
+      "id": "duplicate_event_replay",
+      "expected": "duplicate",
+      "observed": "duplicate",
+      "passed": true
+    },
+    {
+      "id": "late_old_event_rejected",
+      "expected": "rejected",
+      "observed": "rejected",
+      "passed": true
+    },
+    {
+      "id": "jev_other_account_denied",
+      "expected": "ACCESS_DENIED",
+      "observed": "ACCESS_DENIED",
+      "passed": true
+    }
+  ],
+  "summary": {
+    "passed": 17,
+    "total": 17
+  },
+  "input_sha256": {
+    "portfolio_projects/policy_lifecycle.py": "5f1c608ddfd7ee08e11b44ca3539b89fe012f7dafec0f6c7017707818301b33b",
+    "portfolio_projects/source_lifecycle_demo/events.json": "23f57e39402574e4ebbce92d23a2b5a7c064cc47d55d8dfc2d0de3afb97c4e62",
+    "portfolio_projects/renteria-sourcegate/sourcegate.py": "dddf58ae230bcf055f134791910fdd2d9a13858a379de52cbbef7631fe74a8ae",
+    "portfolio_projects/renteria-tracelens/tracelens.py": "32bdab5c81fcadd7efdff00cdda440e96e5ea45524b122868fb30e42887d5726",
+    "portfolio_projects/renteria-evidenceweave/src/evidenceweave/pipeline.py": "450b4faea2df5ebd6b34225dc0ed0dd80380eea495fcceacfdfd5bdcc6b00b51",
+    "portfolio_projects/renteria-evidenceweave/src/evidenceweave/models.py": "fda0fd05456593de7fcd1b8d25995390fe54c063ff52d0c41e9af4e079b8f2f2",
+    "portfolio_projects/jev-routed-genai-support-desk/policy_gate.py": "26ad5ab86ec1747ee13dee9db844c4f03746140230feb7b2248a2f5fc6fa3ab3",
+    "scripts/source_lifecycle_demo.py": "de3a387b4a0273beef2bdc0227179df3217681ad4666b80239ce30452f5fb45b"
+  }
+}
