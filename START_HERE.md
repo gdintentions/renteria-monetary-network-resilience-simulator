@@ -7,6 +7,7 @@
 A growing portfolio of working AI systems, governance controls, simulation models, local-first prototypes, and recruiter-safe demonstrations. The projects are designed to show not only what a system can do, but how its evidence, uncertainty, controls, limitations, and test results can be inspected.
 
 - [Portfolio validation matrix — external benchmarks, failures, next engineering responses](docs/VALIDATION_MATRIX.md)
+- **[Source update and withdrawal tutorial — November 29, 2026](docs/SOURCE_LIFECYCLE_TUTORIAL.md)** — runnable source-version checks across SourceGate, TraceLens, EvidenceWeave and an offline JEV approval guard, with a Governed RAG companion and recorded synthetic results.
 - **[November 2, 2026 portfolio engineering work log — Governed RAG NLI comparison and monetary stress-test plan](docs/PORTFOLIO_WORK_LOG_2026-11-02.md)**
 - [Portfolio evidence review and test results](EVIDENCE_REVIEW_2026-09-25.md)
 - [Public recruiter snapshots for private-source projects](docs/PORTFOLIO_PROJECT_SNAPSHOTS.md)
