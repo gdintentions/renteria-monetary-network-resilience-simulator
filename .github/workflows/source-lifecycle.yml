@@ -1,0 +1,51 @@
+name: Source lifecycle portfolio checks
+
+on:
+  push:
+    paths:
+      - "portfolio_projects/policy_lifecycle.py"
+      - "portfolio_projects/source_lifecycle_demo/**"
+      - "portfolio_projects/renteria-sourcegate/**"
+      - "portfolio_projects/renteria-tracelens/**"
+      - "portfolio_projects/renteria-evidenceweave/**"
+      - "portfolio_projects/jev-routed-genai-support-desk/policy_gate.py"
+      - "scripts/source_lifecycle_demo.py"
+      - "tests/test_policy_lifecycle.py"
+      - "tests/test_source_lifecycle_integrations.py"
+      - ".github/workflows/source-lifecycle.yml"
+  pull_request:
+    paths:
+      - "portfolio_projects/**"
+      - "scripts/source_lifecycle_demo.py"
+      - "tests/test_policy_lifecycle.py"
+      - "tests/test_source_lifecycle_integrations.py"
+      - ".github/workflows/source-lifecycle.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lifecycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        python: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install 'pytest>=8.3,<9'
+      - name: Run affected project and lifecycle tests
+        run: python -m pytest -q tests/test_policy_lifecycle.py tests/test_source_lifecycle_integrations.py portfolio_projects/renteria-sourcegate portfolio_projects/renteria-tracelens portfolio_projects/renteria-evidenceweave/tests --junitxml=artifacts/source-lifecycle/junit.xml
+      - name: Reproduce lifecycle walkthrough and record source hashes
+        run: python -m scripts.source_lifecycle_demo --source-revision "$(git rev-parse HEAD)" --json artifacts/source-lifecycle/results.json
+      - name: Preserve evidence including failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-lifecycle-python-${{ matrix.python }}
+          path: artifacts/source-lifecycle/
+          retention-days: 90

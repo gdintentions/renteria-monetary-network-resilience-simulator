@@ -19,10 +19,13 @@ class Source:
     authority: float = 0.7
     freshness: float = 0.8
     uri: str = ""
+    version: int | None = None
 
     def __post_init__(self) -> None:
         if not 0 <= self.authority <= 1 or not 0 <= self.freshness <= 1:
             raise ValueError("authority and freshness must be in [0, 1]")
+        if self.version is not None and (type(self.version) is not int or self.version < 1):
+            raise ValueError("version must be a positive integer or omitted")
 
 
 @dataclass(frozen=True)

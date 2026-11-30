@@ -77,3 +77,17 @@ The hosted runtime and bundled Python are rebuilt and tested before Pages deploy
 
 The v0.2.0 scope is a complete, inspectable synthetic portfolio demonstration.
 Independent real-world labels, live providers and production acceptance remain separate gates.
+
+
+## Source version observations November 29 2026
+
+The [source lifecycle tutorial](../../docs/SOURCE_LIFECYCLE_TUTORIAL.md) adds
+`diagnose_lifecycle` for observed candidate-to-source version bindings. It reports
+ineligible selected or used evidence against a trusted registry at the supplied
+time. Reports contain identifiers and reason codes rather than policy text.
+Eligibility at a later cutoff does not retroactively invalidate a historical
+answer. Answer correctness and independent policy validation remain unmeasured.
+
+Run `python -m scripts.source_lifecycle_demo` from the repository root to replay
+the shared synthetic walkthrough. Existing diagnosis and replay defaults remain
+unchanged; local verification passed 63 affected project and lifecycle tests.

@@ -133,6 +133,45 @@ def diagnose(trace):
             result["status"] = "JUDGE_DISAGREEMENT"
     return result
 
+def diagnose_lifecycle(trace, registry, *, as_of, account_scope):
+    """Check observed source bindings against a trusted registry at a stated time.
+
+    This reports eligibility of IDs, not semantic support or answer correctness.
+    It never changes the existing retrieval diagnosis or silently repairs a trace.
+    """
+    retrieval = diagnose(trace)
+    if "retrieval_ran" not in trace:
+        raise ValueError("lifecycle diagnosis requires an observed retrieval trace")
+    versions = trace.get("source_versions")
+    ids = [row["id"] for row in trace["candidates"]]
+    if not isinstance(versions, dict) or set(versions) != set(ids):
+        raise ValueError("source_versions must bind every observed candidate exactly once")
+    observations = {}
+    for pid in ids:
+        binding = versions[pid]
+        if not isinstance(binding, dict) or set(binding) != {"source_id", "version"}:
+            raise ValueError("source bindings contain only source_id and version")
+        observations[pid] = {**binding, **registry.assess(
+            binding["source_id"], binding["version"], as_of=as_of,
+            account_scope=account_scope)}
+    ineligible = {pid for pid, row in observations.items() if not row["eligible"]}
+    used = trace.get("used_ids")
+    if ineligible.intersection(used or []):
+        status = "INELIGIBLE_SOURCE_USED"
+    elif ineligible.intersection(trace["kept_ids"]):
+        status = "INELIGIBLE_SOURCE_SELECTED"
+    elif retrieval["status"] == "RETRIEVAL_NOT_RUN":
+        status = "RETRIEVAL_NOT_RUN"
+    elif used is None:
+        status = "ANSWER_USAGE_UNOBSERVED"
+    else:
+        status = "CURRENT_SELECTED_SOURCES"
+    # Validate time and scope even when no candidates were observed.
+    registry.active(as_of=as_of, account_scope=account_scope)
+    return {"status": status, "observed_at": as_of, "sources": observations,
+            "basis": "observed IDs and trusted lifecycle metadata; not answer correctness"}
+
+
 def sweep(trace, budgets):
     """Counterfactual top-k replay, preserving input rank order and judge labels."""
     if "retrieval_ran" in trace:

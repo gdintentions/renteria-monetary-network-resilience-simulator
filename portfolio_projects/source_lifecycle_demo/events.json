@@ -1,0 +1,35 @@
+[
+  {
+    "event_id": "baggage-published-v1",
+    "source_id": "baggage-policy",
+    "version": 1,
+    "operation": "publish",
+    "effective_at": "2026-11-29T12:00:00Z",
+    "received_at": "2026-11-29T12:00:00Z",
+    "account_scope": "demo-a",
+    "text": "The checked baggage fee is $25.",
+    "claims": {"baggage_fee": 25}
+  },
+  {
+    "event_id": "baggage-revised-v2",
+    "source_id": "baggage-policy",
+    "version": 2,
+    "operation": "publish",
+    "effective_at": "2026-11-29T12:01:00Z",
+    "received_at": "2026-11-29T12:01:00Z",
+    "account_scope": "demo-a",
+    "text": "The checked baggage fee is $40.",
+    "claims": {"baggage_fee": 40}
+  },
+  {
+    "event_id": "baggage-withdrawn-v3",
+    "source_id": "baggage-policy",
+    "version": 3,
+    "operation": "withdraw",
+    "effective_at": "2026-11-29T12:02:00Z",
+    "received_at": "2026-11-29T12:02:00Z",
+    "account_scope": "demo-a",
+    "text": "",
+    "claims": {}
+  }
+]

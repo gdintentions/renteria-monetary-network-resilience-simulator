@@ -55,7 +55,7 @@ The November 11, 2026 Pacific offline comparison used the same **35 developer-au
 | Required human handoffs caught | 1/8 | 6/8 | 8/8 |
 | Unnecessary human handoffs | 0/27 | 1/27 | 0/27 |
 
-Keep the original runs and failure register. v0.1.0 incorrectly escalated a delayed shipment with negative sentiment (R19). v0.1.1 corrected that regression and two missed handoffs. A tracking paraphrase (R29) and an exchange paraphrase (R30) still went to clarification. The archive separately reports 25 local Python tests and a disposable SQLite restore drill. This specification adds no test execution or measurements. The raw run JSONs pin v0.1.0 to `8bdb1cb64986f7deb8c9c50735f93f23c6b1628f` and v0.1.1 to `5ffd646aa5b7f5395d8bb8a69f1a214f3b324aa8`. See the source record below.
+Keep the original runs and failure register. v0.1.0 incorrectly escalated a delayed shipment with negative sentiment (R19). v0.1.1 corrected that regression and two missed handoffs. A tracking paraphrase (R29) and an exchange paraphrase (R30) still went to clarification. The archive separately reports 25 local Python tests and a disposable SQLite restore drill. The November 12 specification added no test execution or measurements; the later policy approval guard below records separate synthetic checks. The raw run JSONs pin v0.1.0 to `8bdb1cb64986f7deb8c9c50735f93f23c6b1628f` and v0.1.1 to `5ffd646aa5b7f5395d8bb8a69f1a214f3b324aa8`. See the source record below.
 
 ## 5. Restore and replay
 
@@ -91,3 +91,20 @@ Any future public source release should use synthetic fixtures and redacted summ
 - **Original concept:** @DataScienceBrain’s user-supplied tutorial images, `IMG_2191.jpeg` through `IMG_2206.jpeg`, checked against `docs/slide-source.sha256`.
 - **Prototype record:** `Jev_Routed_GenAI_Support_Desk_v0.1.1.zip`. Within the archive, see `docs/project-charter.md`, `docs/architecture.md`, `reports/before-after/v0.1.1.md`, `reports/failure-register.md`, `reports/local-verification.md`, `deploy/restore-drill.md`, `validation/protocol.md`, and the two November 11 JSON runs in `benchmarks/runs/`.
 - **Portfolio conventions:** [Portfolio entry point](https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/START_HERE.md) · [November 7 evidence register](https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/docs/CURRENT_EVIDENCE_2026-11-07.md) · [Recruiter snapshots](https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/docs/PORTFOLIO_PROJECT_SNAPSHOTS.md) · [Production rollout](https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/docs/PRODUCTION_ROLLOUT.md) · [Validation queue](https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/docs/VALIDATION_NEXT_SESSION_2026-11-06.md).
+
+
+## Offline policy approval guard November 29 2026
+
+An executable [policy gate](policy_gate.py) now extends this specification with a
+separate, deterministic preview-and-approval exercise. It binds an extract to a
+source version and checks scope, reviewer role, current version, expiry, approval
+state, preparation time and content again before an approval simulation. A
+revision or withdrawal after preview preparation causes approval to be denied.
+
+The [shared tutorial](../../docs/SOURCE_LIFECYCLE_TUTORIAL.md) and
+[local receipt](../../artifacts/source_lifecycle_2026-11-29/local-results.json)
+record 17 synthetic cross-project walkthrough checks and 63 affected project
+and lifecycle tests. These are new checks separate from the archived routing
+results above. The guard uses trusted synthetic context supplied by the harness;
+it does not add real authentication, customer delivery, refund actions or live
+provider evaluation. It does not restore or modify the archived router.
