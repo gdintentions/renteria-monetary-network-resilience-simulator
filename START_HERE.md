@@ -1,5 +1,8 @@
 # Renteria AI Systems Portfolio — Start Here
 
+**Featured case study: [Governed policy Q&A — SourceGate + Governed RAG + TraceLens](docs/GOVERNED_RAG_CASE_STUDY.md).** Start here for one integrated engineering story, executable synthetic evidence, a frozen external-relevance pilot and published failures. Other projects remain supporting labs and research.
+
+
 [![Portfolio](https://img.shields.io/badge/Renteria%20AI%20Systems%20Portfolio-Growing-1f3a5f?style=for-the-badge)](https://github.com/gdintentions)
 [![Focus](https://img.shields.io/badge/Focus-AI%20Systems%20%7C%20Governance%20%7C%20Simulation-2f5d8c?style=for-the-badge)](https://github.com/gdintentions)
 [![Recruiter](https://img.shields.io/badge/Recruiter-Public%20Evidence%20Index-2ea44f?style=for-the-badge)](docs/PORTFOLIO_PROJECT_SNAPSHOTS.md)
@@ -94,12 +97,10 @@ flowchart LR
 
 ## Recommended recruiter review path — 10 minutes
 
-1. **Start with the [live Governed RAG review demonstration](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/#governed-rag).** Inspect the synthetic draft, sources, withholding and simulated review; then view the Monetary Simulator's scenario assumptions and published backtest failures.
-2. **Read the Governed RAG snapshot.** This establishes the portfolio’s evidence-and-governance control pattern.
-3. **Compare the two Governed RAG demos.** Demo v1 emphasizes the operational control loop; v2 emphasizes model comparison and measurable retrieval behavior.
-4. **Review Polyglot Relay.** It carries governance ideas into multilingual and accessibility-focused interaction.
-5. **Review Context Atlas, Local Model Workbench, Notes Evidence RAG, and Personal Assistant Ledger.** These show local-first data handling, inspectable state, explicit boundaries, and smaller testable system components.
-6. **Finish with ArgusLoop and EvidenceWeave.** These extend the same discipline into governed agent execution and evidence intelligence.
+1. **Read the [integrated Governed RAG case study](docs/GOVERNED_RAG_CASE_STUDY.md).** Follow SourceGate admission, the actual extractive engine, TraceLens observations and the held draft.
+2. **Inspect the evidence.** Compare 32/32 synthetic workflow checks with the frozen external-relevance pilot: 26/117 relevant citations and 0/4 strict abstentions. Read the limitations and next gate before interpreting the numbers.
+3. **Try the [public browser miniature](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/#governed-rag).** Its simulated review is separate from the Python integration and authenticated service.
+4. **Explore supporting labs selectively.** TraceLens and SourceGate are components of the lead case study. JEV is an extension; the Monetary Simulator, EvidenceWeave and other projects retain their own research evidence and open gates.
 
 ## Shared engineering standards
 
