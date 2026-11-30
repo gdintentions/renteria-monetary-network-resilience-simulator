@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-11-30T04:35:55.317458+00:00",
+  "generated_at_utc": "2026-11-30T04:39:34.649673+00:00",
   "source_revision": null,
   "python": "3.12.14",
   "scope": "Developer-authored fictional policies and deterministic adapters; no live model, authentication, delivery, or independent policy validation.",
@@ -122,7 +122,7 @@
     "portfolio_projects/source_lifecycle_demo/events.json": "23f57e39402574e4ebbce92d23a2b5a7c064cc47d55d8dfc2d0de3afb97c4e62",
     "portfolio_projects/renteria-sourcegate/sourcegate.py": "dddf58ae230bcf055f134791910fdd2d9a13858a379de52cbbef7631fe74a8ae",
     "portfolio_projects/renteria-tracelens/tracelens.py": "32bdab5c81fcadd7efdff00cdda440e96e5ea45524b122868fb30e42887d5726",
-    "portfolio_projects/renteria-evidenceweave/src/evidenceweave/pipeline.py": "450b4faea2df5ebd6b34225dc0ed0dd80380eea495fcceacfdfd5bdcc6b00b51",
+    "portfolio_projects/renteria-evidenceweave/src/evidenceweave/pipeline.py": "3beea5dd56016356bd5bd75913b9b1bcb22ab6074d463215ef263667482666d3",
     "portfolio_projects/renteria-evidenceweave/src/evidenceweave/models.py": "fda0fd05456593de7fcd1b8d25995390fe54c063ff52d0c41e9af4e079b8f2f2",
     "portfolio_projects/jev-routed-genai-support-desk/policy_gate.py": "26ad5ab86ec1747ee13dee9db844c4f03746140230feb7b2248a2f5fc6fa3ab3",
     "scripts/source_lifecycle_demo.py": "de3a387b4a0273beef2bdc0227179df3217681ad4666b80239ce30452f5fb45b"

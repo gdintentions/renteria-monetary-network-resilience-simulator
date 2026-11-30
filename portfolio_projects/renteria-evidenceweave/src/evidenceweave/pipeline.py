@@ -1,7 +1,7 @@
 from __future__ import annotations
 
-from collections import Counter
 import json
+from collections import Counter
 
 from .graph import ClaimGraph
 from .models import Answer, Claim, EvidenceBlock, Modality, Source
