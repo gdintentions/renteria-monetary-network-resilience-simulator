@@ -251,6 +251,330 @@
   "runner_selection": {
     "provider": "GitHub Actions",
     "label": "ubuntu-24.04",
-    "rollout_validation": "separate from dated baseline"
+    "rollout_validation": "10 successful manual workflow runs; see runner_rollout"
+  },
+  "runner_rollout": {
+    "summary": {
+      "workflow_runs": 10,
+      "successful_workflows": 10,
+      "jobs": 17,
+      "runner_label": "ubuntu-24.04",
+      "runner_image_versions": [
+        "20261129.29.1"
+      ],
+      "maximum_observed_concurrent_jobs": 2,
+      "rollout_rounded_runner_minutes": 17,
+      "earlier_batch_rounded_runner_minutes": 33,
+      "session_rounded_runner_minutes": 50,
+      "runner_minute_cap": 120,
+      "rounding_basis": "ceil((job completed_at - started_at)/60) per job; conservative runner-time estimate, not a billing statement",
+      "first_run_created_at": "2026-12-11T08:06:29Z",
+      "last_job_completed_at": "2026-12-11T08:16:51Z",
+      "all_job_controls_observed": true
+    },
+    "projects": [
+      {
+        "project": "Governed RAG",
+        "status": "success",
+        "new_scope": "157 tests per Python 3.11/3.12 job",
+        "evidence_access": "private receipts retained for authorized review"
+      },
+      {
+        "project": "Polyglot Relay",
+        "status": "success",
+        "new_scope": "4 Node tests, build/audit and 4 bounded checks",
+        "evidence_access": "private receipts retained for authorized review"
+      },
+      {
+        "project": "Governed RAG demo",
+        "status": "success",
+        "new_scope": "6 tests",
+        "evidence_access": "private receipts retained for authorized review"
+      },
+      {
+        "project": "Governed RAG comparison lab",
+        "status": "success",
+        "new_scope": "6 tests",
+        "evidence_access": "private receipts retained for authorized review"
+      },
+      {
+        "project": "Monetary Network Resilience Simulator",
+        "status": "success",
+        "new_scope": "47 root tests plus 4 bounded checks per each of 7 matrix targets",
+        "evidence_access": "public receipts"
+      },
+      {
+        "project": "Context Atlas",
+        "status": "success",
+        "new_scope": "15 unit tests and 8 bounded checks",
+        "evidence_access": "private receipts retained for authorized review"
+      },
+      {
+        "project": "Local Model Workbench",
+        "status": "success",
+        "new_scope": "16 unit tests and 8 bounded checks; adapter/missing-runtime only",
+        "evidence_access": "private receipts retained for authorized review"
+      },
+      {
+        "project": "Notes Evidence RAG",
+        "status": "success",
+        "new_scope": "15 unit tests and 8 bounded checks",
+        "evidence_access": "private receipts retained for authorized review"
+      },
+      {
+        "project": "Personal Assistant Ledger",
+        "status": "success",
+        "new_scope": "19 unit tests and 8 bounded checks",
+        "evidence_access": "private receipts retained for authorized review"
+      }
+    ],
+    "public_runs": [
+      {
+        "repository": "gdintentions/renteria-monetary-network-resilience-simulator",
+        "repository_name": "renteria-monetary-network-resilience-simulator",
+        "id": 48742825757,
+        "url": "https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/actions/runs/48742825757",
+        "workflow": ".github/workflows/bounded-engineering.yml",
+        "event": "workflow_dispatch",
+        "head_sha": "6e57815b964a7032352896e2d0352f1eb4baf334",
+        "status": "completed",
+        "conclusion": "success",
+        "run_attempt": 1,
+        "created_at": "2026-12-11T08:12:51Z",
+        "jobs": [
+          {
+            "id": 149839016500,
+            "name": "recovery (monetary-simulator)",
+            "conclusion": "success",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "started_at": "2026-12-11T08:12:56Z",
+            "completed_at": "2026-12-11T08:13:17Z",
+            "duration_seconds": 21,
+            "runner_image": "ubuntu-24.04",
+            "runner_image_version": "20261129.29.1",
+            "runner_version": "2.338.2",
+            "controls_observed": {
+              "contents_read": true,
+              "checkout_credentials_disabled": true,
+              "action_commit_pins": true
+            },
+            "test_summaries": [
+              "{\"project\": \"monetary-simulator\", \"status\": \"passed\", \"checks\": 4}"
+            ]
+          },
+          {
+            "id": 149839016976,
+            "name": "recovery (qrcn)",
+            "conclusion": "success",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "started_at": "2026-12-11T08:13:48Z",
+            "completed_at": "2026-12-11T08:13:57Z",
+            "duration_seconds": 9,
+            "runner_image": "ubuntu-24.04",
+            "runner_image_version": "20261129.29.1",
+            "runner_version": "2.338.2",
+            "controls_observed": {
+              "contents_read": true,
+              "checkout_credentials_disabled": true,
+              "action_commit_pins": true
+            },
+            "test_summaries": [
+              "{\"project\": \"qrcn\", \"status\": \"passed\", \"checks\": 4}"
+            ]
+          },
+          {
+            "id": 149839016989,
+            "name": "recovery (argusloop)",
+            "conclusion": "success",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "started_at": "2026-12-11T08:13:47Z",
+            "completed_at": "2026-12-11T08:13:59Z",
+            "duration_seconds": 12,
+            "runner_image": "ubuntu-24.04",
+            "runner_image_version": "20261129.29.1",
+            "runner_version": "2.338.2",
+            "controls_observed": {
+              "contents_read": true,
+              "checkout_credentials_disabled": true,
+              "action_commit_pins": true
+            },
+            "test_summaries": [
+              "{\"project\": \"argusloop\", \"status\": \"passed\", \"checks\": 4}"
+            ]
+          },
+          {
+            "id": 149839017050,
+            "name": "recovery (sourcegate)",
+            "conclusion": "success",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "started_at": "2026-12-11T08:13:24Z",
+            "completed_at": "2026-12-11T08:13:44Z",
+            "duration_seconds": 20,
+            "runner_image": "ubuntu-24.04",
+            "runner_image_version": "20261129.29.1",
+            "runner_version": "2.338.2",
+            "controls_observed": {
+              "contents_read": true,
+              "checkout_credentials_disabled": true,
+              "action_commit_pins": true
+            },
+            "test_summaries": [
+              "{\"project\": \"sourcegate\", \"status\": \"passed\", \"checks\": 4}"
+            ]
+          },
+          {
+            "id": 149839017066,
+            "name": "recovery (evidenceweave)",
+            "conclusion": "success",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "started_at": "2026-12-11T08:13:30Z",
+            "completed_at": "2026-12-11T08:13:45Z",
+            "duration_seconds": 15,
+            "runner_image": "ubuntu-24.04",
+            "runner_image_version": "20261129.29.1",
+            "runner_version": "2.338.2",
+            "controls_observed": {
+              "contents_read": true,
+              "checkout_credentials_disabled": true,
+              "action_commit_pins": true
+            },
+            "test_summaries": [
+              "{\"project\": \"evidenceweave\", \"status\": \"passed\", \"checks\": 4}"
+            ]
+          },
+          {
+            "id": 149839017068,
+            "name": "recovery (continuity-router)",
+            "conclusion": "success",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "started_at": "2026-12-11T08:13:16Z",
+            "completed_at": "2026-12-11T08:13:27Z",
+            "duration_seconds": 11,
+            "runner_image": "ubuntu-24.04",
+            "runner_image_version": "20261129.29.1",
+            "runner_version": "2.338.2",
+            "controls_observed": {
+              "contents_read": true,
+              "checkout_credentials_disabled": true,
+              "action_commit_pins": true
+            },
+            "test_summaries": [
+              "{\"project\": \"continuity-router\", \"status\": \"passed\", \"checks\": 4}"
+            ]
+          },
+          {
+            "id": 149839017075,
+            "name": "recovery (tracelens)",
+            "conclusion": "success",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "started_at": "2026-12-11T08:13:02Z",
+            "completed_at": "2026-12-11T08:13:14Z",
+            "duration_seconds": 12,
+            "runner_image": "ubuntu-24.04",
+            "runner_image_version": "20261129.29.1",
+            "runner_version": "2.338.2",
+            "controls_observed": {
+              "contents_read": true,
+              "checkout_credentials_disabled": true,
+              "action_commit_pins": true
+            },
+            "test_summaries": [
+              "{\"project\": \"tracelens\", \"status\": \"passed\", \"checks\": 4}"
+            ]
+          }
+        ],
+        "artifacts": [
+          {
+            "id": 16500290006,
+            "name": "engineering-monetary-simulator",
+            "digest": "sha256:b4d7dc8cf62787e5159ed61ed4d854f2b05a83b861568c18a4944602aff1a7bb"
+          },
+          {
+            "id": 16500280118,
+            "name": "engineering-continuity-router",
+            "digest": "sha256:0f6b63cce717f959dcd6c74591561b8cf0ad4e54ad07608b4e0f2ea167e531f4"
+          },
+          {
+            "id": 16499997607,
+            "name": "engineering-sourcegate",
+            "digest": "sha256:ebc27316d52293e4757c6eed33c3ad4a873cfe2861c54c7da79d7ba0b005d397"
+          },
+          {
+            "id": 16499866368,
+            "name": "engineering-qrcn",
+            "digest": "sha256:da2b1f327e2f865f55a7ddb1a18b9b82784ae60152518b7111f359dc42bffcdc"
+          },
+          {
+            "id": 16498984018,
+            "name": "engineering-argusloop",
+            "digest": "sha256:2dd240681ffe221bbd0d8af5f4a7069fba5f22a9360db87b25b8818b26127be0"
+          },
+          {
+            "id": 16498909096,
+            "name": "engineering-evidenceweave",
+            "digest": "sha256:d13aadcb9a878e9d32161327e1a04d4b90a27cb7bfc4cfbbcd2394274c1ccfb4"
+          },
+          {
+            "id": 16498574843,
+            "name": "engineering-tracelens",
+            "digest": "sha256:2b1ea11b9fc3551e97d32ad758277e02b02ba7bb1e7fb8dacefda7c4e3844d45"
+          }
+        ],
+        "artifact_digest_basis": "GitHub artifact metadata; no new archive rehash claim"
+      },
+      {
+        "repository": "gdintentions/renteria-monetary-network-resilience-simulator",
+        "repository_name": "renteria-monetary-network-resilience-simulator",
+        "id": 48742675064,
+        "url": "https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/actions/runs/48742675064",
+        "workflow": ".github/workflows/demo-tests.yml",
+        "event": "workflow_dispatch",
+        "head_sha": "6e57815b964a7032352896e2d0352f1eb4baf334",
+        "status": "completed",
+        "conclusion": "success",
+        "run_attempt": 1,
+        "created_at": "2026-12-11T08:11:49Z",
+        "jobs": [
+          {
+            "id": 149838514174,
+            "name": "test",
+            "conclusion": "success",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "started_at": "2026-12-11T08:11:55Z",
+            "completed_at": "2026-12-11T08:12:32Z",
+            "duration_seconds": 37,
+            "runner_image": "ubuntu-24.04",
+            "runner_image_version": "20261129.29.1",
+            "runner_version": "2.338.2",
+            "controls_observed": {
+              "contents_read": true,
+              "checkout_credentials_disabled": true,
+              "action_commit_pins": true
+            },
+            "test_summaries": [
+              "47 passed in 0.33s"
+            ]
+          }
+        ],
+        "artifacts": [],
+        "artifact_digest_basis": "GitHub artifact metadata; no new archive rehash claim"
+      }
+    ]
   }
 }

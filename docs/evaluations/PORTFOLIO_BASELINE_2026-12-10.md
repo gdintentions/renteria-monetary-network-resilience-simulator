@@ -63,11 +63,35 @@ Public artifact records:
 
 Private source, private run links, private artifact contents and raw private logs are excluded from this public register. Authorized reviewers can use the corresponding private repository's dated evaluation record. Existing historical benchmarks and published failures remain evidence and are not replaced by these synthetic passes.
 
+## Manual VM configuration verification
+
+**All 10 newly dispatchable workflow runs passed across the nine repositories (17 jobs).** These rollout checks ran from 2026-12-11T08:06:29Z through 2026-12-11T08:16:51Z and are separate from the 22-workflow baseline above. They verify the new manual-launch/runner configuration against the unchanged application and test commands; they are not new independent quality studies. Browser, lifecycle and additional recovery results remain identified by their original baseline receipts.
+
+| Project | New rollout scope | Conclusion | Receipt access |
+|---|---|---|---|
+| Governed RAG | 157 tests per Python 3.11/3.12 job | success | Private receipts retained for authorized review. |
+| Polyglot Relay | 4 Node tests, build/audit and 4 bounded checks | success | Private receipts retained for authorized review. |
+| Governed RAG demo | 6 tests | success | Private receipts retained for authorized review. |
+| Governed RAG comparison lab | 6 tests | success | Private receipts retained for authorized review. |
+| Monetary Network Resilience Simulator | 47 root tests plus 4 bounded checks per each of 7 matrix targets | success | [48742825757](https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/actions/runs/48742825757); [48742675064](https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/actions/runs/48742675064) |
+| Context Atlas | 15 unit tests and 8 bounded checks | success | Private receipts retained for authorized review. |
+| Local Model Workbench | 16 unit tests and 8 bounded checks; adapter/missing-runtime only | success | Private receipts retained for authorized review. |
+| Notes Evidence RAG | 15 unit tests and 8 bounded checks | success | Private receipts retained for authorized review. |
+| Personal Assistant Ledger | 19 unit tests and 8 bounded checks | success | Private receipts retained for authorized review. |
+
+Private measured commits, job IDs, run URLs and logs remain in the authorized private records.
+
+All 17 job logs report `ubuntu-24.04` (runner image `20261129.29.1`), `Contents: read`, `persist-credentials: false` and action downloads by commit SHA. The observed maximum was **2 simultaneous jobs**, within the two-job limit. Configured job timeouts remain 8–10 minutes. The new jobs use approximately **17 rounded runner-minutes**; with the earlier 33, the session estimate is **50/120**. This rounds each job's elapsed runtime up to a minute and is not a billing statement. No billing or connector permission settings were changed.
+
+The machine-readable record includes the public rollout receipts and a safe project summary.
+
+This verification does not close real model inference, independent answer/translation/domain accuracy, full JEV end-to-end recovery or the additional outbound-network/privilege isolation gates.
+
 ## Repeatable VM execution
 
 Recommended backend: **standard GitHub Actions `ubuntu-24.04`**, using the existing GitHub connection. Grok coordinates dispatch and results review; its own conversational container is not the VM runner. [GitHub's runner specifications](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) document the standard Ubuntu VM labels and included usage for private repositories.
 
-The **Demo test suite** and **Bounded engineering recovery** workflows now support manual launch: Actions → select the workflow → Run workflow → main. The eight private baseline test workflows use the same manual-launch pattern. The configuration update adds explicit Ubuntu 24.04, read-only repository job permissions, checkout credential persistence disabled, verified action commit SHAs, 8–10 minute per-job timeouts and maximum matrix parallelism of two. Its first manual execution must be checked separately from the dated results above. Ubuntu's OS label is not a frozen image digest; retain the exact runner-image version and resolved environment for each run.
+The **Demo test suite** and **Bounded engineering recovery** workflows now support manual launch: Actions → select the workflow → Run workflow → main. The eight private baseline test workflows use the same manual-launch pattern. The configuration update adds explicit Ubuntu 24.04, read-only repository job permissions, checkout credential persistence disabled, verified action commit SHAs, 8–10 minute per-job timeouts and maximum matrix parallelism of two. Its manual execution was verified in the separate rollout recorded above. Ubuntu's OS label is not a frozen image digest; retain the exact runner-image version and resolved environment for each run.
 
 Grok's authorized private-code connector access is separate from each runner's repository-scoped job token. Read-only job permissions do not remove connector access. A results-only coordinator is possible with a separate connector restriction, but the owner has selected continued authorized private-code access. Only approved summaries belong in this public portfolio.
 
