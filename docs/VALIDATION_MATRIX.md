@@ -15,6 +15,13 @@ A passing test means only that the tested behavior passed under the stated condi
 | **ArgusLoop** | 21 deterministic controls in disposable GitHub Actions VM: policy gating, coordinates, fake adapter dispatch | **21/21 PASS** | No fixed-case failures; real-GUI failure categories remain explicitly untested | Vision-planner accuracy, live desktop task completion, unexpected UI/dialog handling, consequential-action safety | Supervised disposable GUI benchmark with synthetic accounts; record task completion and false approval/block rates |
 | **EvidenceWeave** | ConflictQA COMP/TripleConf structured conflict benchmark, 430 paired items | Precision **0.9773**; recall **0.4000**; F1 **0.5677** | **258 missed known conflicts**; **4 false positives** | Free-text NLI/contradiction extraction, LLM reasoning quality, production evidence adjudication | Entity/relation normalization; distinguish multi-valued facts; multi-hop conflict reasoning; text-level contradiction layer |
 
+
+## Current VM evidence — 2026-12-10
+
+**22 successful workflows across all nine repositories**, with bounded coverage for the seven nested components. [Verified counts, public receipts, limitations and VM launch instructions](evaluations/PORTFOLIO_BASELINE_2026-12-10.md). This successor register updates older execution-status statements while preserving historical evaluations and failures.
+
+GitHub Actions standard Ubuntu 24.04 is the selected VM backend. Baseline workflows now support manual launch. Real local-model inference, full JEV end-to-end recovery and independent domain/answer-support validation remain open. Passing synthetic checks do not establish general accuracy or production readiness.
+
 ## Public failure evidence
 
 ### Governed RAG

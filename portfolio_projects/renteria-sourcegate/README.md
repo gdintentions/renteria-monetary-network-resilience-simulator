@@ -4,6 +4,13 @@
 
 A corrective workflow retrieves local evidence, evaluates it, optionally invokes a search adapter for missing claims, checks source allowlists and expiry, detects conflicts in structured claims, and returns cited extracts or a review-required result.
 
+
+## Current bounded VM evidence — 2026-12-10
+
+Passed shared source-lifecycle, Python/browser reliability and bounded engineering checks. Independent missing-evidence and policy-admission evaluation remains open.
+
+[Portfolio run receipts, precise scope and VM launch instructions](../../docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). The shared workflow counts overlap across components and Python versions; they are not independent accuracy samples.
+
 ## Original contribution
 
 Correction is constrained by explicit source permissions, fact coverage, expiry and conflict checks. Web fallback is opt-in. Every output excerpt retains an exact evidence ID and URL. Conflicting evidence blocks the answer rather than being blended into fluent text.

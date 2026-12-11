@@ -2,6 +2,13 @@
 
 > **Distributed transaction integrity, simulated moving-target defense, and bounded failover. Not a quantum clearinghouse, bank, cryptocurrency, or payment processor.**
 
+
+## Current bounded VM evidence — 2026-12-10
+
+9 tests passed per Python version (3.11 and 3.12), with six recorded scenario outputs; bounded engineering checks also passed. This classical protocol simulation is not quantum-hardware or real network validation.
+
+[Portfolio run receipts, precise scope and VM launch instructions](../../docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). The shared workflow counts overlap across components and Python versions; they are not independent accuracy samples.
+
 ## Start here
 
 This is a self-contained project in the [Renteria AI Systems Portfolio](../../START_HERE.md).

@@ -2,6 +2,13 @@
 
 This page gives recruiters and reviewers a public, non-sensitive overview of projects whose working source repositories are currently private. It is intentionally factual: capabilities listed here are limited to behavior implemented in the corresponding repository and verified by its checked-in tests or documented demo boundaries.
 
+
+## Current VM evidence — 2026-12-10
+
+**22 successful workflows across all nine repositories**, with bounded coverage for the seven nested components. [Verified counts, public receipts, limitations and VM launch instructions](evaluations/PORTFOLIO_BASELINE_2026-12-10.md). This successor register updates older execution-status statements while preserving historical evaluations and failures.
+
+GitHub Actions standard Ubuntu 24.04 is the selected VM backend. Baseline workflows now support manual launch. Real local-model inference, full JEV end-to-end recovery and independent domain/answer-support validation remain open. Passing synthetic checks do not establish general accuracy or production readiness.
+
 ## Current verification — November 20, 2026 Pacific
 
 The [current evidence register](CURRENT_EVIDENCE_2026-11-20.md) covers **14 systems plus two related RAG demo variants in nine accessible owned repositories**. JEV is one system; the RAG Guardrails lab is an extension, not an additional system. The [machine-readable release gates](RELEASE_GATES.json) now include JEV with all five organizational/production gates pending.

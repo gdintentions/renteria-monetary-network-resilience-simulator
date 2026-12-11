@@ -7,6 +7,13 @@
 
 This is the **public, bounded engineering portfolio**. Recruiters can inspect actual source, run tests and explore browser demos without receiving access to the original private development repositories. The materials are intentionally synthetic and educational; the public source is not a mirror of the private applications.
 
+
+## Current VM evidence — 2026-12-10
+
+**22 successful workflows across all nine repositories**, with bounded coverage for the seven nested components. [Verified counts, public receipts, limitations and VM launch instructions](docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). This successor register updates older execution-status statements while preserving historical evaluations and failures.
+
+GitHub Actions standard Ubuntu 24.04 is the selected VM backend. Baseline workflows now support manual launch. Real local-model inference, full JEV end-to-end recovery and independent domain/answer-support validation remain open. Passing synthetic checks do not establish general accuracy or production readiness.
+
 ## Four projects to review first
 
 | Project | Run in browser | Inspect implementation | Tests, evidence and limitations |

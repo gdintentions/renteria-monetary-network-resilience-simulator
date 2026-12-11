@@ -3,6 +3,13 @@
 **Portfolio specification · November 12, 2026 Pacific**  
 **Readiness:** Offline prototype with historical synthetic development evidence. Live-provider evaluation, personal technical ownership, observed human workflow, independent review, selected-host validation, operator acceptance, and production readiness are open.
 
+
+## Current bounded VM evidence — 2026-12-10
+
+The current policy_gate.py component is exercised by the shared source-lifecycle walkthrough, including stale, withdrawn and wrong-account evidence cases. Full historical support-desk implementation recovery and end-to-end evaluation remain open; a component pass does not establish the whole app.
+
+[Portfolio run receipts, precise scope and VM launch instructions](../../docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). The shared workflow counts overlap across components and Python versions; they are not independent accuracy samples.
+
 ## 1. System concept and source
 
 The support desk is a synthetic retail workflow for order status, product questions, returns or exchanges, and complaints. A typed decision model supplies routing signals. Application rules choose between an order lookup, a small-model draft, a larger-model draft, human handoff, and a clarifying question. A second check screens generated drafts against approved facts and policy. The portfolio prototype gives a support agent a review queue and records decisions locally.

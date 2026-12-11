@@ -11,6 +11,13 @@ it is not a copy of the social-media tutorial.
 > on a disposable profile with synthetic data, remain at the computer, and keep PyAutoGUI's
 > corner failsafe available.
 
+
+## Current bounded VM evidence — 2026-12-10
+
+Passed four bounded process/replay/restore checks; the preserved controlled policy report passed 21/21 cases. Dry-run policy behavior only; no real desktop, vision or external-account actions were tested.
+
+[Portfolio run receipts, precise scope and VM launch instructions](../../docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). The shared workflow counts overlap across components and Python versions; they are not independent accuracy samples.
+
 ## Why this version is different
 
 - Typed actions with bounds and cross-field validation

@@ -10,6 +10,13 @@ confidence number.
 This is a ground-up portfolio product inspired by multimodal GraphRAG architecture. Its original
 contribution is a **provenance-first conflict layer** and the transparent **Evidence Integrity Score**.
 
+
+## Current bounded VM evidence — 2026-12-10
+
+Passed shared source-lifecycle checks and bounded engineering checks. Independent conflict/answer-support judgments remain open.
+
+[Portfolio run receipts, precise scope and VM launch instructions](../../docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). The shared workflow counts overlap across components and Python versions; they are not independent accuracy samples.
+
 ## Product thesis
 
 Most document-chat systems optimize for a fluent answer. EvidenceWeave optimizes for a defensible

@@ -23,6 +23,13 @@
 
 A portfolio-grade scenario simulator for exploring how competing global monetary and payment networks could evolve over a 10–15 year horizon under geopolitical, fiscal, cyber, commodity, and digital-currency shocks.
 
+
+## Current VM evidence — 2026-12-10
+
+**22 successful workflows across all nine repositories**, with bounded coverage for the seven nested components. [Verified counts, public receipts, limitations and VM launch instructions](docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). This successor register updates older execution-status statements while preserving historical evaluations and failures.
+
+GitHub Actions standard Ubuntu 24.04 is the selected VM backend. Baseline workflows now support manual launch. Real local-model inference, full JEV end-to-end recovery and independent domain/answer-support validation remain open. Passing synthetic checks do not establish general accuracy or production readiness.
+
 ## Portfolio role
 
 This is the portfolio’s **quantitative systems and resilience layer**. It demonstrates how uncertain, interacting systems can be represented with transparent assumptions, seeded simulations, agent behavior, network structure, public-data calibration, and recruiter-friendly visual analysis.

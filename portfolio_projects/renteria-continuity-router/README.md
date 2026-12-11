@@ -4,6 +4,13 @@
 
 An asynchronous router accepts provider callables, applies classification allowlists, retries transient failures, opens failed-provider circuits, permits a single recovery probe, and enforces a total wall-clock request budget.
 
+
+## Current bounded VM evidence — 2026-12-10
+
+Passed Python/browser reliability and bounded engineering checks. Representative host/operator failover and acceptance targets remain open.
+
+[Portfolio run receipts, precise scope and VM launch instructions](../../docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). The shared workflow counts overlap across components and Python versions; they are not independent accuracy samples.
+
 ## Original contribution
 
 Failover is authorized per data classification. A restricted request cannot silently move to a public-only provider. The router propagates cancellation and programming errors, omits prompts from event logs, and returns a review-required state rather than promising that a human has been notified.

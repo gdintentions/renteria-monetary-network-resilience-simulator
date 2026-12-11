@@ -4,6 +4,13 @@
 
 Accepts a ranked retrieval trace, selected passage IDs, and supplied judge labels. Produces a hit/noise/miss/cut matrix, stage-specific diagnosis, optional gold-label recall, and top-k counterfactual replay.
 
+
+## Current bounded VM evidence — 2026-12-10
+
+Passed shared source-lifecycle, Python/browser reliability and bounded engineering checks. Independent retrieval/claim-support validation remains open.
+
+[Portfolio run receipts, precise scope and VM launch instructions](../../docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). The shared workflow counts overlap across components and Python versions; they are not independent accuracy samples.
+
 ## Original contribution
 
 A bounded judge pool cannot prove that the entire corpus lacks an answer. TraceLens requires exhaustive corpus annotations to confirm that diagnosis, reports judge disagreement, and preserves unknown states. Exported reports contain passage IDs rather than raw text.

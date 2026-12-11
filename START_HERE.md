@@ -20,6 +20,13 @@ A growing portfolio of working AI systems, governance controls, simulation model
 - **[Recruiter source guide: four inspected public projects, actual code, tests, demos and safety boundaries](PUBLIC_SOURCE_GUIDE.md)**
 - [Runnable demo-safe source showcase](demo_safe/README.md)
 
+
+## Current VM evidence — 2026-12-10
+
+**22 successful workflows across all nine repositories**, with bounded coverage for the seven nested components. [Verified counts, public receipts, limitations and VM launch instructions](docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). This successor register updates older execution-status statements while preserving historical evaluations and failures.
+
+GitHub Actions standard Ubuntu 24.04 is the selected VM backend. Baseline workflows now support manual launch. Real local-model inference, full JEV end-to-end recovery and independent domain/answer-support validation remain open. Passing synthetic checks do not establish general accuracy or production readiness.
+
 ## Portfolio thesis
 
 The portfolio is organized around five recurring questions:

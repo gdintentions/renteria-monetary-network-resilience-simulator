@@ -7,6 +7,13 @@ This directory contains self-contained recruiter-safe project snapshots that ext
 
 Each project retains its own dependency manifest and documentation so it can be reviewed independently without changing the Monetary Network Resilience Simulator runtime.
 
+
+## Current VM evidence — 2026-12-10
+
+**22 successful workflows across all nine repositories**, with bounded coverage for the seven nested components. [Verified counts, public receipts, limitations and VM launch instructions](../docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). This successor register updates older execution-status statements while preserving historical evaluations and failures.
+
+GitHub Actions standard Ubuntu 24.04 is the selected VM backend. Baseline workflows now support manual launch. Real local-model inference, full JEV end-to-end recovery and independent domain/answer-support validation remain open. Passing synthetic checks do not establish general accuracy or production readiness.
+
 ## Reliability and evidence projects — October 10, 2026
 
 - [Renteria TraceLens](renteria-tracelens/README.md) — Stage-specific misses, judge disagreement, top-k replay.

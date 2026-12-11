@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "evidence_date": "2026-12-10",
+  "scope": "bounded synthetic/fixture execution",
+  "completed_workflows": 22,
+  "successful_workflows": 22,
+  "job_logs_retained": 32,
+  "artifact_archives_verified": 28,
+  "public_measured_sha": "96ce4745f4bb4be46ee17cdb9891c7f143585641",
+  "repositories": [
+    {
+      "project": "Governed RAG",
+      "status": "SYNTHETIC_PASS",
+      "result": "157 tests passed in each Python 3.11/3.12 job; dependency audit and container smoke passed. The separate loopback drill passed 16/16 checks and 40/40 bounded synthetic requests.",
+      "limitations": "Independent answer-support and abstention review, representative deployment/load/recovery targets and operator acceptance remain open. The earlier PrivacyQA/NFCorpus findings remain historical evidence; these fixture passes do not overturn them.",
+      "evidence": "private receipts retained for authorized review"
+    },
+    {
+      "project": "Polyglot Relay",
+      "status": "SYNTHETIC_PASS",
+      "result": "4 Node tests passed; build and dependency audit passed; 4 bounded engineering checks passed.",
+      "limitations": "Independent bilingual judgments, live translation/voice providers, accessibility acceptance and representative multilingual quality remain open.",
+      "evidence": "private receipts retained for authorized review"
+    },
+    {
+      "project": "Governed RAG demo",
+      "status": "SYNTHETIC_PASS",
+      "result": "6 tests passed; 4 bounded recovery/process checks passed.",
+      "limitations": "A sample-data demonstration of the operating pattern. This copy is not an independent validation of Governed RAG or real policy-answer accuracy.",
+      "evidence": "private receipts retained for authorized review"
+    },
+    {
+      "project": "Governed RAG comparison lab",
+      "status": "SYNTHETIC_PASS",
+      "result": "6 tests passed; 4 bounded recovery/process checks passed.",
+      "limitations": "Synthetic retrieval comparisons and authored policy examples do not establish general answer accuracy. This related demo is not an independent study.",
+      "evidence": "private receipts retained for authorized review"
+    },
+    {
+      "project": "Monetary Network Resilience Simulator",
+      "status": "SYNTHETIC_PASS",
+      "result": "47 root tests passed. The seven-target bounded engineering matrix passed four process/replay/restore checks per target.",
+      "limitations": "Passing scenario fixtures do not validate economic forecasts, real-world resilience or production operation.",
+      "evidence": "public receipts"
+    },
+    {
+      "project": "Context Atlas",
+      "status": "SYNTHETIC_PASS",
+      "result": "15 unit tests, 8 bounded checks and 7 browser checks passed.",
+      "limitations": "Independent judgments of note links, representative imports/updates/deletions and real-user acceptance remain open.",
+      "evidence": "private receipts retained for authorized review"
+    },
+    {
+      "project": "Local Model Workbench",
+      "status": "SYNTHETIC_PASS",
+      "result": "16 unit tests, 8 bounded checks and 4 browser checks passed.",
+      "limitations": "Only adapter/mock and missing-runtime behavior was exercised. No actual model weights or real model inference were verified. A capable permitted runtime, model hashes and independently scored tasks are still required.",
+      "evidence": "private receipts retained for authorized review"
+    },
+    {
+      "project": "Notes Evidence RAG",
+      "status": "SYNTHETIC_PASS",
+      "result": "15 unit tests, 8 bounded checks and 7 browser checks passed.",
+      "limitations": "Independent claim-support, missing-evidence/conflict evaluation and generated-mode checks using a verified local model remain open. Valid citation IDs alone do not establish support.",
+      "evidence": "private receipts retained for authorized review"
+    },
+    {
+      "project": "Personal Assistant Ledger",
+      "status": "SYNTHETIC_PASS",
+      "result": "19 unit tests, 8 bounded checks and 6 browser checks passed.",
+      "limitations": "Representative user acceptance, independently reviewed memory/task behavior and operator recovery acceptance remain open. External actions remain drafts; no sending capability is established.",
+      "evidence": "private receipts retained for authorized review"
+    }
+  ],
+  "nested_components": [
+    {
+      "path": "portfolio_projects/renteria-evidenceweave",
+      "project": "EvidenceWeave",
+      "result": "Passed shared source-lifecycle checks and bounded engineering checks.",
+      "limitations": "Independent conflict/answer-support judgments remain open."
+    },
+    {
+      "path": "portfolio_projects/renteria-sourcegate",
+      "project": "SourceGate",
+      "result": "Passed shared source-lifecycle, Python/browser reliability and bounded engineering checks.",
+      "limitations": "Independent missing-evidence and policy-admission evaluation remains open."
+    },
+    {
+      "path": "portfolio_projects/renteria-tracelens",
+      "project": "TraceLens",
+      "result": "Passed shared source-lifecycle, Python/browser reliability and bounded engineering checks.",
+      "limitations": "Independent retrieval/claim-support validation remains open."
+    },
+    {
+      "path": "portfolio_projects/renteria-continuity-router",
+      "project": "ContinuityRouter",
+      "result": "Passed Python/browser reliability and bounded engineering checks.",
+      "limitations": "Representative host/operator failover and acceptance targets remain open."
+    },
+    {
+      "path": "portfolio_projects/renteria-argusloop",
+      "project": "ArgusLoop",
+      "result": "Passed four bounded process/replay/restore checks; the preserved controlled policy report passed 21/21 cases.",
+      "limitations": "Dry-run policy behavior only; no real desktop, vision or external-account actions were tested."
+    },
+    {
+      "path": "portfolio_projects/qrcn",
+      "project": "QRCN",
+      "result": "9 tests passed per Python version (3.11 and 3.12), with six recorded scenario outputs; bounded engineering checks also passed.",
+      "limitations": "This classical protocol simulation is not quantum-hardware or real network validation."
+    },
+    {
+      "path": "portfolio_projects/jev-routed-genai-support-desk",
+      "project": "JEV Routed GenAI Support Desk",
+      "result": "The current policy_gate.py component is exercised by the shared source-lifecycle walkthrough, including stale, withdrawn and wrong-account evidence cases.",
+      "limitations": "Full historical support-desk implementation recovery and end-to-end evaluation remain open; a component pass does not establish the whole app."
+    }
+  ],
+  "public_runs": [
+    {
+      "repository": "gdintentions/renteria-monetary-network-resilience-simulator",
+      "id": 48734918517,
+      "name": "QRCN research prototype tests",
+      "path": ".github/workflows/qrcn-tests.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "96ce4745f4bb4be46ee17cdb9891c7f143585641",
+      "run_attempt": 1,
+      "html_url": "https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/actions/runs/48734918517",
+      "artifacts": [
+        {
+          "id": 16494939262,
+          "name": "qrcn-scenario-evidence",
+          "digest": "sha256:cd995faa467007a75409bdff4540c8af168409814d4b64da755ea0be17f84d26"
+        }
+      ]
+    },
+    {
+      "repository": "gdintentions/renteria-monetary-network-resilience-simulator",
+      "id": 48734919581,
+      "name": "Source lifecycle portfolio checks",
+      "path": ".github/workflows/source-lifecycle.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "96ce4745f4bb4be46ee17cdb9891c7f143585641",
+      "run_attempt": 1,
+      "html_url": "https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/actions/runs/48734919581",
+      "artifacts": [
+        {
+          "id": 16496570347,
+          "name": "source-lifecycle-python-3.12",
+          "digest": "sha256:fcb63ca2f59d19e0444782a23133f2bfdc5f8f3550f237245e67bfdd8e45cdd1"
+        },
+        {
+          "id": 16496264826,
+          "name": "source-lifecycle-python-3.11",
+          "digest": "sha256:39d5e988198ce6f0582967f01f0a699ba145e661a852cd08fbdadc0d65fe4fc0"
+        }
+      ]
+    },
+    {
+      "repository": "gdintentions/renteria-monetary-network-resilience-simulator",
+      "id": 48734929824,
+      "name": "Reliability project acceptance",
+      "path": ".github/workflows/reliability-projects.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "96ce4745f4bb4be46ee17cdb9891c7f143585641",
+      "run_attempt": 1,
+      "html_url": "https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/actions/runs/48734929824",
+      "artifacts": [
+        {
+          "id": 16496775492,
+          "name": "reliability-acceptance-python-3.12",
+          "digest": "sha256:9ed5cf21fd5a6751e73b48fbba9082255ecdce126f119799ac69f32438eb7853"
+        },
+        {
+          "id": 16495349535,
+          "name": "reliability-acceptance-python-3.11",
+          "digest": "sha256:39857f65b7049de63dda126ad06c940b8e8a2e17169438b48cb2f6ee31d54613"
+        }
+      ]
+    },
+    {
+      "repository": "gdintentions/renteria-monetary-network-resilience-simulator",
+      "id": 47611941574,
+      "name": "Bounded engineering recovery",
+      "path": ".github/workflows/bounded-engineering.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "96ce4745f4bb4be46ee17cdb9891c7f143585641",
+      "run_attempt": 2,
+      "html_url": "https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/actions/runs/47611941574",
+      "artifacts": [
+        {
+          "id": 16496975054,
+          "name": "engineering-continuity-router",
+          "digest": "sha256:8bf0c7bb73833f665ae2ccbe2f3c5f0772a449c295bdc8a38ce4467a8153f3dd"
+        },
+        {
+          "id": 16496358358,
+          "name": "engineering-tracelens",
+          "digest": "sha256:d12c3a8a624091860c961d04aaeb6f8ef9440258e3b651969f02cc16fef1d319"
+        },
+        {
+          "id": 16496348334,
+          "name": "engineering-qrcn",
+          "digest": "sha256:facc0cd88b233c7ee8a6810f7a4dd3d1c7a72280294a730104f45f7f5a619565"
+        },
+        {
+          "id": 16496318585,
+          "name": "engineering-evidenceweave",
+          "digest": "sha256:a5ccccb6930d3fc261653204342e55d2a98037e3c9ce9e7cb3cacd9dc4e6445f"
+        },
+        {
+          "id": 16496313655,
+          "name": "engineering-argusloop",
+          "digest": "sha256:6def3992c5f8a8f93455e87e1cd1d2a3c5dc38ad12ba829008bc3b6f387466ec"
+        },
+        {
+          "id": 16495963271,
+          "name": "engineering-monetary-simulator",
+          "digest": "sha256:83dbae462f7ff65326aa5911469ad5026870b2287700b1119b43a5f56ab78f8b"
+        },
+        {
+          "id": 16495503824,
+          "name": "engineering-sourcegate",
+          "digest": "sha256:46de864e39f267332fa75cedd8ea15b67a3f0f828f0034da700ec08d1e3d1a37"
+        }
+      ]
+    },
+    {
+      "repository": "gdintentions/renteria-monetary-network-resilience-simulator",
+      "id": 47611941502,
+      "name": "Demo test suite",
+      "path": ".github/workflows/demo-tests.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "96ce4745f4bb4be46ee17cdb9891c7f143585641",
+      "run_attempt": 2,
+      "html_url": "https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/actions/runs/47611941502",
+      "artifacts": []
+    }
+  ],
+  "limits": [
+    "Passing authored fixtures and bounded synthetic drills do not establish general accuracy, independent review or production readiness.",
+    "Repeated Python versions, related demo copies and overlapping suites are not independent samples; do not combine their counts into an accuracy percentage.",
+    "Real local-model inference, full JEV end-to-end recovery and independently labeled domain/answer-support evaluation remain open.",
+    "Standard hosted VMs are ephemeral execution environments. Network egress denial and removal of runner sudo privileges have not been verified; loopback binding is not outbound-network isolation."
+  ],
+  "runner_selection": {
+    "provider": "GitHub Actions",
+    "label": "ubuntu-24.04",
+    "rollout_validation": "separate from dated baseline"
+  }
+}

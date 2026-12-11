@@ -2,6 +2,13 @@
 
 Release baseline: Governed RAG's synthetic recruiter workflow, not its uncompleted organizational production validation. Scope applies to all connected repositories and the nested ArgusLoop/EvidenceWeave projects. Shared requirements are working behavior, input/failure controls, reproducible checks, inspectable evidence, a safe demonstration, recovery appropriate to the runtime, and explicit limitations. Tests of authored examples are never independent quality studies.
 
+
+## Current VM evidence — 2026-12-10
+
+**22 successful workflows across all nine repositories**, with bounded coverage for the seven nested components. [Verified counts, public receipts, limitations and VM launch instructions](evaluations/PORTFOLIO_BASELINE_2026-12-10.md). This successor register updates older execution-status statements while preserving historical evaluations and failures.
+
+GitHub Actions standard Ubuntu 24.04 is the selected VM backend. Baseline workflows now support manual launch. Real local-model inference, full JEV end-to-end recovery and independent domain/answer-support validation remain open. Passing synthetic checks do not establish general accuracy or production readiness.
+
 ## Implemented and verified
 
 - Governed RAG: supervised service hardening, labeled evaluation scaffolding, held-out NFCorpus report, and a deployed synthetic reviewer miniature. Its nine contract checks and mobile browser checks passed before release.
