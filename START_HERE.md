@@ -9,12 +9,16 @@
 
 A growing portfolio of working AI systems, governance controls, simulation models, local-first prototypes, and recruiter-safe demonstrations. The projects are designed to show not only what a system can do, but how its evidence, uncertainty, controls, limitations, and test results can be inspected.
 
+**[Open the connected browser portfolio](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/portfolio.html)** · **[Try the interactive demos](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/)** · **[See the latest test results](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/portfolio.html#evidence)**
+
+The browser portfolio uses shared navigation across the showcase, case study and specialist labs. Each demo leads back to this project guide and to its scoped evidence.
+
 - [Portfolio validation matrix — external benchmarks, failures, next engineering responses](docs/VALIDATION_MATRIX.md)
 - **[Source update and withdrawal tutorial — November 29, 2026](docs/SOURCE_LIFECYCLE_TUTORIAL.md)** — runnable source-version checks across SourceGate, TraceLens, EvidenceWeave and an offline JEV approval guard, with a Governed RAG companion and recorded synthetic results.
 - **[November 2, 2026 portfolio engineering work log — Governed RAG NLI comparison and monetary stress-test plan](docs/PORTFOLIO_WORK_LOG_2026-11-02.md)**
 - [Portfolio evidence review and test results](EVIDENCE_REVIEW_2026-09-25.md)
 - [Public recruiter snapshots for private-source projects](docs/PORTFOLIO_PROJECT_SNAPSHOTS.md)
-- **[Current evidence and open acceptance gates — November 20, 2026](docs/CURRENT_EVIDENCE_2026-11-20.md)** — 14 systems plus two related RAG demo variants; measured results, current audit status, and mainline versus draft boundaries.
+- **[Preserved evidence and acceptance-gate snapshot — November 20, 2026](docs/CURRENT_EVIDENCE_2026-11-20.md)** — 14 systems plus two related RAG demo variants; measured results, current audit status, and mainline versus draft boundaries for that date.
 - [Preserved November 7 evidence register](docs/CURRENT_EVIDENCE_2026-11-07.md) — historical inventory and results for that date.
 - [Live browser demo-safe showcase](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/)
 - **[Recruiter source guide: four inspected public projects, actual code, tests, demos and safety boundaries](PUBLIC_SOURCE_GUIDE.md)**
@@ -86,7 +90,6 @@ flowchart LR
 | **Renteria Personal Assistant Ledger** | [Safe demo](demo_safe/personal-assistant-ledger/README.md) · [snapshot](docs/PORTFOLIO_PROJECT_SNAPSHOTS.md#renteria-personal-assistant-ledger) · private source | Memory & task governance | Editable memory, reminder state machine, approval states, audit trail |
 | **Renteria ArgusLoop** | [Public source](portfolio_projects/renteria-argusloop/README.md) | Governed vision-driven automation | Typed computer-use actions, policy gating, normalized coordinates, audit logs, dry-run safeguards |
 | **Renteria EvidenceWeave** | [Public source](portfolio_projects/renteria-evidenceweave/README.md) | Multimodal evidence intelligence | Provenance records, conflict detection, cross-modal agreement, explainable integrity scoring |
-
 | **Renteria TraceLens** | [Browser demo](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/reliability/#tracelens) · [Public source](portfolio_projects/renteria-tracelens/README.md) | Retrieval diagnosis & evaluation | Stage-specific misses, judge disagreement, top-k replay |
 | **Renteria ContinuityRouter** | [Browser demo](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/reliability/#continuity-router) · [Public source](portfolio_projects/renteria-continuity-router/README.md) | AI infrastructure & resilience | Authorized failover, request deadlines, circuit recovery |
 | **Renteria SourceGate** | [Browser demo](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/reliability/#sourcegate) · [Public source](portfolio_projects/renteria-sourcegate/README.md) | Corrective retrieval & evidence governance | Source allowlists, expiry, fact coverage, conflict abstention |
@@ -159,3 +162,4 @@ Private source repositories remain private unless explicitly released. The publi
 
 
 Next phase: [personal technical ownership, independent validation, and organizational acceptance queue](docs/VALIDATION_NEXT_SESSION_2026-11-06.md). These gates remain open; the first ownership exercise awaits the participant’s explanation.
+

@@ -1,9 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>QRCN | Transaction Integrity &amp; Failover Lab</title>
+<title>QRCN transaction integrity lab | Renteria AI Systems Portfolio</title>
 <style>
 :root{font-family:Inter,system-ui,-apple-system,sans-serif;color:#e8f0f5;background:#0b1523}*{box-sizing:border-box}body{margin:0}main{max-width:1080px;margin:0 auto;padding:38px 20px 70px}h1{font-size:clamp(30px,5vw,52px);letter-spacing:-.045em;margin:6px 0 10px}h2{font-size:19px;margin:0 0 14px}p{color:#afc2d5;line-height:1.65}a{color:#b3e7ef}.eyebrow{color:#7bd4ca;letter-spacing:.17em;text-transform:uppercase;font-size:12px;font-weight:700}.pill{background:#153b42;border:1px solid #246e70;border-radius:30px;padding:6px 12px;color:#9fece5;font-size:12px;font-weight:600}.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}.panel{background:#122338;border:1px solid #27435f;border-radius:15px;padding:22px}.field{display:grid;gap:7px;margin:12px 0}label{font-size:13px;color:#bacddd}select,input{width:100%;font:inherit;border-radius:9px;padding:11px;border:1px solid #426080;background:#0b1728;color:#fff}button{background:#73d7cc;border:0;color:#07212b;padding:12px 20px;border-radius:9px;font-weight:750;cursor:pointer}button:hover{background:#a5f4e8}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #fff}.muted{font-size:12px;color:#9bb0c6}.flow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:19px 0}.node{padding:14px 12px;border:1px solid #4a6785;border-radius:10px;background:#183148;min-width:95px;text-align:center;font-size:13px}.arrow{color:#7bd4ca}.status{padding:9px 12px;border-radius:9px;display:inline-block;font-weight:750}.accepted{background:#214c41;color:#a9eacb}.rejected{background:#5a3135;color:#ffc2c3}.unavailable{background:#55482b;color:#fae3a8}ol{padding-left:24px;line-height:1.9;color:#bdd0de}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#07111e;padding:16px;border-radius:10px;color:#a5efda;max-height:320px;overflow:auto}footer{border-top:1px solid #29435d;margin-top:34px;padding-top:17px;font-size:13px;color:#a4bad0}@media(max-width:740px){.cards{grid-template-columns:1fr}.node{min-width:75px;padding:11px 7px;font-size:11px}}
-</style></head><body><main>
+</style><link rel="stylesheet" href="../portfolio.css">
+</head><body>
+<header class="portfolio-shell">
+  <div class="portfolio-shell-inner">
+    <a class="portfolio-brand" href=".././#home">Renteria AI Systems Portfolio<span>Interactive demos · Source · Evidence</span></a>
+    <nav aria-label="Portfolio navigation">
+      <a href=".././#home">Demos</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../portfolio.html#evidence">Test results</a>
+      <a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator">GitHub</a>
+    </nav>
+  </div>
+</header><main>
 <div class="eyebrow">Renteria AI Systems Portfolio / Research Prototype</div>
 <h1>Quantum-Resilient<br>Clearing Network</h1>
 <p>Explore how transaction-integrity checks, simulated key epochs, replay rejection and node failover behave under deliberate faults. <strong>This browser demo is a synthetic scenario visualizer, not the Python engine or a live payment network.</strong></p>
@@ -46,4 +58,11 @@ const ol=document.getElementById("events");ol.replaceChildren();
 for(const event of result.events){const li=document.createElement("li");li.textContent=event;ol.appendChild(li);}
 document.getElementById("receipt").textContent=JSON.stringify({demo_only:true,transaction_id:"synthetic-"+String(sequence).padStart(3,"0"),amount_usd:amt,scenario:kind,status:result.status,route:result.node,local_commits:result.count,events:result.events},null,2);
 });
-</script></body></html>
+</script><footer class="portfolio-footer">
+  <div><strong>Renteria AI Systems Portfolio</strong>
+    <p>Connected demonstrations, inspectable source and scoped evidence.</p>
+    <nav aria-label="Portfolio resources"><a href="../portfolio.html">Portfolio overview</a><a href=".././#home">Interactive demos</a><a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/START_HERE.md">Written portfolio guide</a><a href="../portfolio.html#evidence">Latest test results</a></nav>
+    <p>Public demos use synthetic examples. Full private implementations remain restricted; each project's validation limits stay visible.</p>
+  </div>
+</footer>
+</body></html>

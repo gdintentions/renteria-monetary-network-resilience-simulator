@@ -60,7 +60,7 @@ function render(envelope){
 function switchProject(){
  const key=location.hash.slice(1);project=definitions[key]?key:'tracelens';
  if(busy){boot();}
- const def=definitions[project];$('title').textContent=def.title;$('intro').textContent=def.intro;document.title=def.title+' · Renteria Reliability Lab';
+ const def=definitions[project];$('title').textContent=def.title;$('intro').textContent=def.intro;document.title=def.title+' | Renteria AI Systems Portfolio';
  $('scenario').replaceChildren(...def.scenarios.map(([value,text])=>new Option(text,value)));
  $('trace-controls').hidden=project!=='tracelens';$('router-controls').hidden=project!=='continuity-router';$('source-controls').hidden=project!=='sourcegate';
  $('source-link').href='https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/tree/main/portfolio_projects/renteria-'+project;
@@ -81,3 +81,4 @@ $('run').addEventListener('click',()=>{
 $('download').addEventListener('click',()=>{if(!last)return;const url=URL.createObjectURL(new Blob([JSON.stringify(last,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=project+'-synthetic-evidence.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
 for(const id of ['scenario','trace','classification','budget','web-allowed'])$(id).addEventListener('input',invalidate);
 $('reset').addEventListener('click',reset);$('restart').addEventListener('click',boot);window.addEventListener('hashchange',switchProject);switchProject();boot();
+

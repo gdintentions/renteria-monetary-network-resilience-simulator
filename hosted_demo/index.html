@@ -3,27 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Renteria AI Systems — Demo-Safe Showcase</title>
-<meta name="description" content="Browser-runnable synthetic demonstrations of selected Renteria AI Systems portfolio projects.">
+<title>Interactive demos | Renteria AI Systems Portfolio</title>
+<meta name="description" content="Explore the Renteria AI Systems Portfolio: connected browser demos, project source and verified test evidence.">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="topbar">
-  <a class="brand" href="#home">Renteria AI Systems <span>Demo-Safe Showcase</span></a>
-  <nav aria-label="Primary">
-    <a href="#home">Projects</a>
-    <a href="#boundary">Evidence Boundary</a>
-    <a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/PUBLIC_SOURCE_GUIDE.md">Review source</a>
-    <a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator">GitHub</a>
-  </nav>
+<header class="portfolio-shell">
+  <div class="portfolio-shell-inner">
+    <a class="portfolio-brand" href="./#home">Renteria AI Systems Portfolio<span>Interactive demos · Source · Evidence</span></a>
+    <nav aria-label="Portfolio navigation">
+      <a href="./#home" aria-current="page">Demos</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="portfolio.html#evidence">Test results</a>
+      <a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator">GitHub</a>
+    </nav>
+  </div>
 </header>
 <main id="main">
 <section id="home" class="view active">
   <div class="hero">
-    <p class="eyebrow">PUBLIC · SYNTHETIC · BROWSER-RUNNABLE</p>
+    <p class="eyebrow">RENTERIA AI SYSTEMS PORTFOLIO · INTERACTIVE DEMOS</p>
     <h1>Governed AI, with evidence you can inspect.</h1>
     <p class="lede">Start with one case study: policy evidence moves through SourceGate, Governed RAG and TraceLens. Inspect the workflow, the measured failures and the next validation gate.</p>
+    <div class="portfolio-actions"><a class="portfolio-button" href="portfolio.html">Explore the full portfolio</a><a href="portfolio.html#evidence">See the latest test results</a><a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/START_HERE.md">Read the project guide</a></div>
+    <p class="portfolio-snapshot">Verified execution: <strong>22 baseline workflows passed</strong> · <strong>10 VM launch checks passed</strong> across nine repositories. <a href="portfolio.html#evidence">See dates, scopes and open validation gates.</a></p>
   </div>
   <article class="panel flagship" aria-labelledby="flagship-title">
     <p class="eyebrow">FEATURED CASE STUDY · NOVEMBER 29, 2026</p>
@@ -47,7 +52,11 @@
     <a class="card project" href="reliability/#tracelens"><div class="kicker">Governed RAG component</div><h2>TraceLens</h2><p>Run the Python engine, inspect retrieval misses, judge disagreement and top-k replay.</p></a>
     <a class="card project" href="reliability/#continuity-router"><div class="kicker">Authorized failover</div><h2>ContinuityRouter</h2><p>Inject outages, enforce classification gates and watch bounded circuit recovery.</p></a>
     <a class="card project" href="reliability/#sourcegate"><div class="kicker">Governed RAG component</div><h2>SourceGate</h2><p>Inspect cited extracts, permission-controlled correction and conflict abstention.</p></a>
+
+    <a class="card project" href="qrcn/"><div class="kicker">Transaction integrity research</div><h2>QRCN</h2><p>Explore synthetic tamper, replay and failover scenarios, then inspect the separate Python simulator.</p></a>
+    <a class="card project" href="guardrails-lab/"><div class="kicker">Recorded safeguard comparison</div><h2>Guardrails Evaluation Lab</h2><p>Compare safeguards on the same seven synthetic cases and inspect held or released drafts.</p></a>
   </div>
+  <p class="portfolio-all-projects"><a href="portfolio.html#projects">View all 14 systems and two related RAG demo variants, with their source and evidence →</a></p>
 </section>
 
 <section id="governed-rag" class="view">
@@ -162,8 +171,15 @@
   <p><a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/START_HERE.md">Portfolio Start Here</a> · <a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/tree/main/demo_safe">Demo-safe source miniatures</a></p>
 </section>
 </main>
-<footer>Renteria AI Systems · Demo-safe synthetic showcase · Private working repositories remain restricted.</footer>
+<footer class="portfolio-footer">
+  <div><strong>Renteria AI Systems Portfolio</strong>
+    <p>Connected demonstrations, inspectable source and scoped evidence.</p>
+    <nav aria-label="Portfolio resources"><a href="portfolio.html">Portfolio overview</a><a href="./#home">Interactive demos</a><a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/START_HERE.md">Written portfolio guide</a><a href="portfolio.html#evidence">Latest test results</a></nav>
+    <p>Public demos use synthetic examples. Full private implementations remain restricted; each project's validation limits stay visible.</p>
+  </div>
+</footer>
 <script src="rag-demo.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
+

@@ -1,5 +1,9 @@
 # Hosted Demo-Safe Showcase
 
+[Open the browser portfolio](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/portfolio.html) · [Try the demos](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/) · [Written portfolio guide](../START_HERE.md) · [Latest results](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/portfolio.html#evidence)
+
+The showcase, case study and specialist labs share portfolio navigation and a common footer. The portfolio overview connects all 14 systems and two related RAG variants to their public demos, source and scoped evidence.
+
 This directory is the static browser-hosted presentation layer for selected Renteria AI Systems portfolio projects.
 
 ## Included interactive demos
@@ -45,3 +49,4 @@ python -m http.server 8000 --directory hosted_demo
 ```
 
 Then open `http://127.0.0.1:8000/`.
+

@@ -13,11 +13,15 @@
 
 **[Start Here: portfolio map →](START_HERE.md)**
 
+**[Connected browser portfolio →](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/portfolio.html)** · **[Latest VM test results →](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/portfolio.html#evidence)**
+
+The browser portfolio, interactive demos and written project guide share a clear review path: explore behavior, inspect source, then review the evidence and remaining gates.
+
 **[Recruiter source guide — public code, tests, demos and disclosure limits →](PUBLIC_SOURCE_GUIDE.md)**
 
 **[Validation Matrix →](docs/VALIDATION_MATRIX.md)** — external benchmarks, published failures, and next engineering responses.
 
-**[Live Demo-Safe Showcase →](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/)** — browser-runnable synthetic demonstrations for recruiter and academic review.
+**[Interactive portfolio demos →](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/)** — browser-runnable synthetic demonstrations for recruiter and academic review.
 
 **[Demo-Safe Source Miniatures →](demo_safe/README.md)** — reduced public code without private implementation details.
 
@@ -177,3 +181,4 @@ Educational and research-oriented simulation only. It is not investment, legal, 
 ## Portfolio engineering update — November 6, 2026
 
 [Runtime-specific bounded checks, recovery evidence, and independent-review handoff](docs/PORTFOLIO_ENGINEERING_2026-11-06.md) cover the 14 components beyond Governed RAG. Synthetic engineering results do not close independent validation or production gates.
+

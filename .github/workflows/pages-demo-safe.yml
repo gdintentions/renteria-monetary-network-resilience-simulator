@@ -12,6 +12,7 @@ on:
       - "reliability_lab/**"
       - "reliability_tests/**"
       - "scripts/*reliability*"
+      - "scripts/portfolio_navigation_smoke.cjs"
   workflow_dispatch:
 
 permissions:
@@ -26,6 +27,7 @@ concurrency:
 
 jobs:
   build:
+    timeout-minutes: 10
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
@@ -64,6 +66,11 @@ jobs:
         run: node scripts/reliability_browser_smoke.cjs
         env:
           NODE_PATH: /tmp/reliability-browser/node_modules
+      - name: Verify connected portfolio navigation and retained demos
+        run: node scripts/portfolio_navigation_smoke.cjs
+        env:
+          NODE_PATH: /tmp/reliability-browser/node_modules
+          PORTFOLIO_ARTIFACTS: artifacts/portfolio-navigation/build
       - name: Exercise the Guardrails Evaluation Lab
         run: node scripts/guardrails_browser_smoke.cjs
         env:
@@ -72,19 +79,22 @@ jobs:
         if: always()
         with:
           name: reliability-pages-acceptance
-          path: artifacts/reliability/
+          path: |
+            artifacts/reliability/
+            artifacts/portfolio-navigation/build/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v5
         with:
           path: hosted_demo
 
   deploy:
+    timeout-minutes: 5
     outputs:
       page_url: ${{ steps.deployment.outputs.page_url }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: build
     steps:
       - name: Deploy to GitHub Pages
@@ -92,6 +102,7 @@ jobs:
         uses: actions/deploy-pages@v5
 
   verify-live:
+    timeout-minutes: 10
     needs: deploy
     runs-on: ubuntu-24.04
     steps:
@@ -112,6 +123,12 @@ jobs:
           NODE_PATH: /tmp/reliability-browser/node_modules
           RELIABILITY_BASE_URL: ${{ needs.deploy.outputs.page_url }}reliability/
           RELIABILITY_ARTIFACTS: artifacts/reliability/live
+      - name: Verify the published connected portfolio
+        run: node scripts/portfolio_navigation_smoke.cjs
+        env:
+          NODE_PATH: /tmp/reliability-browser/node_modules
+          PORTFOLIO_BASE_URL: ${{ needs.deploy.outputs.page_url }}
+          PORTFOLIO_ARTIFACTS: artifacts/portfolio-navigation/live
       - name: Exercise the published Guardrails Evaluation Lab
         run: node scripts/guardrails_browser_smoke.cjs
         env:
@@ -121,4 +138,7 @@ jobs:
         if: always()
         with:
           name: reliability-live-browser-evidence
-          path: artifacts/reliability/live/
+          path: |
+            artifacts/reliability/live/
+            artifacts/portfolio-navigation/live/
+

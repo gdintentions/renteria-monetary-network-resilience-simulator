@@ -1,8 +1,19 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
-<title>Reliability Lab · Renteria AI Systems</title><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="lab.css"></head>
-<body><a class="skip" href="#main">Skip to lab</a><header class="topbar"><a class="brand" href="../">Renteria AI Systems <span>Reliability Lab</span></a><nav aria-label="Projects"><a href="#tracelens">TraceLens</a><a href="#continuity-router">ContinuityRouter</a><a href="#sourcegate">SourceGate</a></nav></header>
+<title>Reliability Lab | Renteria AI Systems Portfolio</title><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="../portfolio.css">
+</head>
+<body><a class="skip" href="#main">Skip to lab</a><header class="portfolio-shell">
+  <div class="portfolio-shell-inner">
+    <a class="portfolio-brand" href=".././#home">Renteria AI Systems Portfolio<span>Interactive demos · Source · Evidence</span></a>
+    <nav aria-label="Portfolio navigation">
+      <a href=".././#home">Demos</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../portfolio.html#evidence">Test results</a>
+      <a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator">GitHub</a>
+    </nav>
+  </div>
+</header><nav class="portfolio-project-tabs" aria-label="Projects"><a href="#tracelens">TraceLens</a><a href="#continuity-router">ContinuityRouter</a><a href="#sourcegate">SourceGate</a></nav>
 <main id="main"><div class="pagehead"><p class="eyebrow">ACTUAL PYTHON · SYNTHETIC SCENARIOS · NO ACCOUNT</p><h1 id="title">TraceLens</h1><p id="intro"></p></div>
 <div class="runtime"><span id="runtime" role="status">Loading Python runtime…</span><button id="restart" type="button">Restart runtime</button></div>
 <div class="layout"><section class="panel" aria-labelledby="setup-heading"><h2 id="setup-heading">1. Set up a scenario</h2>
@@ -14,4 +25,11 @@
 </section><section class="panel" aria-labelledby="result-heading"><h2 id="result-heading">2. Inspect the decision</h2><p id="decision" class="decision" aria-live="polite">Ready for a scenario</p><p id="summary">Choose a scenario and run it to see the actual Python output.</p><div id="metrics" class="metrics grid"></div><ol id="events" aria-label="Observed steps"></ol><button id="download" disabled>Download evidence JSON</button><p class="hint">Results stay in this tab. Editing inputs clears the prior result. Reloading resets everything.</p></section></div>
 <section class="panel"><h2>3. Review the full evidence</h2><details><summary>Input, decisions, events, source hashes and scope</summary><pre id="output">No result yet.</pre></details></section>
 <aside class="disclosure"><strong>What this proves.</strong> These demos execute the repository's Python cores in a pinned Pyodide runtime inside a Web Worker. Synthetic scenarios demonstrate bounded control behavior, including failure cases; they do not establish independent retrieval quality, vendor uptime or semantic truth. SourceGate compares supplied claim values; TraceLens relies on supplied labels. No real policy documents, model calls, credentials or external search are used. Runtime files load from this site's origin (about 14 MB once per browser cache). Inputs are processed locally, never sent to an API. <a id="source-link" href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator">Project source</a> · <a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/docs/RELIABILITY_RELEASE.md">Tests, published failures and completion gates</a> · <a href="NOTICE.txt">Runtime attribution</a>.</aside>
-</main><footer>Renteria AI Systems · Evidence before claims.</footer><script src="lab.js"></script></body></html>
+</main><footer class="portfolio-footer">
+  <div><strong>Renteria AI Systems Portfolio</strong>
+    <p>Connected demonstrations, inspectable source and scoped evidence.</p>
+    <nav aria-label="Portfolio resources"><a href="../portfolio.html">Portfolio overview</a><a href=".././#home">Interactive demos</a><a href="https://github.com/gdintentions/renteria-monetary-network-resilience-simulator/blob/main/START_HERE.md">Written portfolio guide</a><a href="../portfolio.html#evidence">Latest test results</a></nav>
+    <p>Public demos use synthetic examples. Full private implementations remain restricted; each project's validation limits stay visible.</p>
+  </div>
+</footer><script src="lab.js"></script></body></html>
+

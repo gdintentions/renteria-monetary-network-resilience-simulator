@@ -3,6 +3,8 @@
 **Featured case study: [Governed policy Q&A — SourceGate + Governed RAG + TraceLens](docs/GOVERNED_RAG_CASE_STUDY.md).** Start here for one integrated engineering story, executable synthetic evidence, a frozen external-relevance pilot and published failures. Other projects remain supporting labs and research.
 
 
+**Browser portfolio:** [Connected project overview](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/portfolio.html) · [Latest test results](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/portfolio.html#evidence).
+
 **Public entry point:** [Interactive demo showcase](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/) · [Portfolio map](START_HERE.md) · [Validation matrix](docs/VALIDATION_MATRIX.md).
 
 This is the **public, bounded engineering portfolio**. Recruiters can inspect actual source, run tests and explore browser demos without receiving access to the original private development repositories. The materials are intentionally synthetic and educational; the public source is not a mirror of the private applications.
@@ -55,3 +57,4 @@ A lightweight [public-source safety check](scripts/check_public_release.py) scan
 **License:** the existing public repository is [MIT-licensed](LICENSE). Do not copy additional private code into this repository without reviewing the intended disclosure and licensing consequences. An existing MIT grant is not made confidential retroactively.
 
 **Release discipline:** keep original private repositories private, use feature branches and reviews for public source changes, avoid real personal/enterprise data, and never call a synthetic pass an independent domain benchmark. Vulnerability reports: see [Security Policy](.github/SECURITY.md).
+

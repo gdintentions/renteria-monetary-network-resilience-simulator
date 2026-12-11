@@ -1,5 +1,7 @@
 # Demo-Safe Portfolio Showcase
 
+[Connected browser portfolio](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/portfolio.html) · [Interactive demos](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/) · [Written portfolio guide](../START_HERE.md)
+
 This directory contains **public, reduced-function demonstrations** of selected private portfolio projects.
 
 These demos are intentionally **not source mirrors**. They use synthetic data, simplified logic, and no credentials, private prompts, personal records, proprietary integrations, or production configuration. Their purpose is to let academics, recruiters, hiring managers, and technical reviewers inspect the engineering pattern without exposing the fuller private implementation.
@@ -32,3 +34,4 @@ Run all public showcase smoke tests with:
 ```bash
 python demo_safe/smoke_test.py
 ```
+
