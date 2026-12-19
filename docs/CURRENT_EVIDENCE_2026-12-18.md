@@ -1,0 +1,74 @@
+# Current portfolio evidence and open gates — December 18, 2026
+
+This dated register succeeds the December 10 execution baseline and the preserved November registers. It does not overwrite them. It records repository state and evidence boundaries as of December 18, 2026.
+
+## Inventory
+
+- **14 maintained portfolio systems** are indexed.
+- **Two related Governed RAG demo variants** are tracked separately and are not counted as independent systems.
+- **Nine project repositories** remain in the bounded execution baseline.
+- A tenth accessible repository, `gdintentions/gdintentions`, is the public recruiter-facing GitHub profile and index; it is not an additional software project.
+- No accessible owned repository is archived. The current index marks no project explicitly paused.
+
+## Verified change since December 11
+
+Commit [f1f02bcf](https://github.com/gdintentions/gdintentions/commit/f1f02bcf886d3a190fa31a4093a0958d4c5124ba) added a public GitHub profile README with direct routes to the integrated Governed RAG case study, selected projects, complete portfolio guide and IBM Community discussion.
+
+This improves recruiter discoverability. It does not change application behavior, test results, independent-validation status or production readiness.
+
+No project-repository commits, newly merged capability changes or new test/evaluation runs were identified after the December 11 VM rollout. The [December 10 baseline](evaluations/PORTFOLIO_BASELINE_2026-12-10.md) remains the latest measured cross-repository execution evidence.
+
+## Current evidence boundaries
+
+The retained baseline reports:
+
+- 22 successful workflows across the nine project repositories.
+- 32 retained job logs and 28 artifact archives with verified digests.
+- A separate December 11 rollout of 10 successful workflows and 17 jobs on Ubuntu 24.04.
+- Synthetic, fixture and contract-test success only within each recorded scope.
+
+These results do not establish independent answer accuracy, real local-model inference, organizational deployment acceptance or production readiness.
+
+## Governed RAG independent review
+
+The November 29 PrivacyQA pilot remains the latest measured policy-relevance result:
+
+- 40 frozen cases: 36 answerable and four gold-unanswerable.
+- MRR@10: 0.4306.
+- Mean Recall@10: 0.1987.
+- Citation relevance labels matched: 26/117.
+- Strict abstention: 0/4.
+
+The frozen eight-output review preparation remains in draft [PR #25](https://github.com/gdintentions/enterprise-ai-chatbot-governed-rag/pull/25). Its bounded batch contains all four gold-unanswerable outputs plus the first four answerable outputs in SHA256 order, with `k=3`, candidate depth 10 and seed 20261129.
+
+As of this register:
+
+- Independent initial reviews: **0/16**.
+- Adjudications: **0/8**.
+- Confirmed independent reviewer assignments: **0**.
+- Capability and independent-validation decisions: **OPEN**.
+
+AI-assisted review, self-review, scaffolding and contract tests must not be reported as qualified independent judgment.
+
+## Project-specific gates retained
+
+| Project or group | Latest verified evidence | Open gate |
+|---|---|---|
+| Governed RAG | December 10–11 synthetic service, container, dependency and recovery checks | Eight-output independent review; selected-host load/recovery; operator acceptance |
+| Polyglot Relay | Unit/build/audit and bounded engineering checks | Independent bilingual and accessibility acceptance |
+| Context Atlas | Unit, bounded and browser checks | Representative real-user acceptance |
+| Monetary Simulator | Root tests and seven-target bounded matrix | Independent domain/scenario review |
+| SourceGate / TraceLens / ContinuityRouter | Lifecycle, reliability and bounded checks | Independent labels and representative-host failover |
+| EvidenceWeave | Historical ConflictQA evaluation and bounded checks | Held-out challenger evaluation with regressions preserved |
+| ArgusLoop | Dry-run policy and bounded checks | No real GUI/account actions tested |
+| QRCN | Classical simulation tests and recorded scenarios | No quantum hardware, real cryptographic network or financial deployment evidence |
+| JEV Support Desk | Current policy-gate component checks | Full application recovery and end-to-end evaluation |
+| Local Model Workbench | Adapter and missing-runtime checks | Real pinned local-model inference |
+| Notes Evidence RAG | Unit, bounded and browser checks | Real-model claim-support and conflict evaluation |
+| Personal Assistant Ledger | State-machine, bounded and browser checks | Operator acceptance; external actions remain drafts |
+
+## Next evidence dependency
+
+The smallest useful next gate remains completion of the frozen eight-output Governed RAG review by two independent policy-competent reviewers with separate adjudication. The review-completion decision and capability decision must be reported separately. The original 40-case baseline and its 0/4 abstention failure remain preserved regardless of the later review outcome.
+
+Only after this review should the portfolio promote a project into a bounded hosted pilot. Host selection must record permitted use, accountable operator, workload, budget, monitoring, recovery targets and acceptance responsibilities before provisioning.
