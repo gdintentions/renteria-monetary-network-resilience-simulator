@@ -18,6 +18,7 @@ The browser portfolio uses shared navigation across the showcase, case study and
 - **[November 2, 2026 portfolio engineering work log — Governed RAG NLI comparison and monetary stress-test plan](docs/PORTFOLIO_WORK_LOG_2026-11-02.md)**
 - [Portfolio evidence review and test results](EVIDENCE_REVIEW_2026-09-25.md)
 - [Public recruiter snapshots for private-source projects](docs/PORTFOLIO_PROJECT_SNAPSHOTS.md)
+- **[Current portfolio evidence and open gates — December 18, 2026](docs/CURRENT_EVIDENCE_2026-12-18.md)** — current inventory, recruiter-profile change, retained execution evidence, independent-review counts and next dependency.
 - **[Preserved evidence and acceptance-gate snapshot — November 20, 2026](docs/CURRENT_EVIDENCE_2026-11-20.md)** — 14 systems plus two related RAG demo variants; measured results, current audit status, and mainline versus draft boundaries for that date.
 - [Preserved November 7 evidence register](docs/CURRENT_EVIDENCE_2026-11-07.md) — historical inventory and results for that date.
 - [Live browser demo-safe showcase](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/)
