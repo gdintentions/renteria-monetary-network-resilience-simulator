@@ -39,7 +39,7 @@ The November 29 PrivacyQA pilot remains the latest measured policy-relevance res
 - Citation relevance labels matched: 26/117.
 - Strict abstention: 0/4.
 
-The frozen eight-output review preparation remains in draft [PR #25](https://github.com/gdintentions/enterprise-ai-chatbot-governed-rag/pull/25). Its bounded batch contains all four gold-unanswerable outputs plus the first four answerable outputs in SHA256 order, with `k=3`, candidate depth 10 and seed 20261129.
+The frozen eight-output review preparation was merged through [PR #25](https://github.com/gdintentions/enterprise-ai-chatbot-governed-rag/pull/25) at governed-RAG commit [`7bd29280`](https://github.com/gdintentions/enterprise-ai-chatbot-governed-rag/commit/7bd2928093a7b26bb3e0adb2d93a9ac3c8cc6f38). Its bounded batch contains all four gold-unanswerable outputs plus the first four answerable outputs in SHA256 order, with `k=3`, candidate depth 10 and seed 20261129. This merges reproducible preparation only; it does not create human judgments.
 
 As of this register:
 
@@ -71,4 +71,4 @@ AI-assisted review, self-review, scaffolding and contract tests must not be repo
 
 The smallest useful next gate remains completion of the frozen eight-output Governed RAG review by two independent policy-competent reviewers with separate adjudication. The review-completion decision and capability decision must be reported separately. The original 40-case baseline and its 0/4 abstention failure remain preserved regardless of the later review outcome.
 
-Only after this review should the portfolio promote a project into a bounded hosted pilot. Host selection must record permitted use, accountable operator, workload, budget, monitoring, recovery targets and acceptance responsibilities before provisioning.
+Governed RAG is now the selected bounded-pilot candidate, with Jason-Bejamin Renteria recorded as pilot owner and accountable operator in the [December 18 pilot charter](https://github.com/gdintentions/enterprise-ai-chatbot-governed-rag/blob/main/docs/BOUNDED_PILOT_CHARTER_2026-12-18.md). The Ubuntu 24.04 single-host class and safety boundary are selected, but the exact host/provider, independent reviewers and adjudicator remain pending. No provisioning, spend, endpoint or pilot execution has occurred.
