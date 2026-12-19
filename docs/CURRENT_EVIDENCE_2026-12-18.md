@@ -16,7 +16,7 @@ Commit [f1f02bcf](https://github.com/gdintentions/gdintentions/commit/f1f02bcf88
 
 This improves recruiter discoverability. It does not change application behavior, test results, independent-validation status or production readiness.
 
-No project-repository commits, newly merged capability changes or new test/evaluation runs were identified after the December 11 VM rollout. The [December 10 baseline](evaluations/PORTFOLIO_BASELINE_2026-12-10.md) remains the latest measured cross-repository execution evidence.
+After the December 11 VM rollout, Governed RAG merged the frozen independent-review preparation and added the bounded-pilot charter and release-readiness link. The associated December 19 UTC engineering workflows passed as recorded below. These changes improve review reproducibility and pilot governance; they do not add reviewer judgments, change the measured 0/4 abstention result or establish production readiness. The [December 10 baseline](evaluations/PORTFOLIO_BASELINE_2026-12-10.md) remains the latest measured cross-repository portfolio-wide execution baseline.
 
 ## Current evidence boundaries
 
@@ -54,7 +54,7 @@ AI-assisted review, self-review, scaffolding and contract tests must not be repo
 
 | Project or group | Latest verified evidence | Open gate |
 |---|---|---|
-| Governed RAG | December 10–11 synthetic service, container, dependency and recovery checks | Eight-output independent review; selected-host load/recovery; operator acceptance |
+| Governed RAG | December 19 UTC review-preparation merge: 174 tests passed per Python version; container smoke and dependency audit passed | Actual eight-output independent judgments; exact-host load/recovery; operator pilot acceptance |
 | Polyglot Relay | Unit/build/audit and bounded engineering checks | Independent bilingual and accessibility acceptance |
 | Context Atlas | Unit, bounded and browser checks | Representative real-user acceptance |
 | Monetary Simulator | Root tests and seven-target bounded matrix | Independent domain/scenario review |
