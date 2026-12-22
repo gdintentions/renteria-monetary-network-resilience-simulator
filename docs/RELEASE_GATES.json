@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-12-21",
   "scope": "Actual production release gates; passing controlled tests alone does not close these gates.",
   "projects": [
     {
@@ -587,11 +587,50 @@
           "evidence": []
         }
       ]
+    },
+    {
+      "id": "humanityloop-research",
+      "name": "HumanityLoop Research",
+      "production_ready": false,
+      "gates": [
+        {
+          "id": "domain_validation",
+          "status": "pending",
+          "requirement": "Collect independently authored and labeled cases, compare equivalent inputs and measure false approvals, misses and handoffs. Validate the rating rubric before making claims about empathy or fairness.",
+          "evidence": [
+            "portfolio_projects/humanityloop/VERIFICATION.md"
+          ]
+        },
+        {
+          "id": "security_boundary",
+          "status": "pending",
+          "requirement": "Review disclosure, identity and consent boundaries on an approved host before using any real data. Keep the research viewer and raw records restricted.",
+          "evidence": []
+        },
+        {
+          "id": "recovery",
+          "status": "pending",
+          "requirement": "Demonstrate restore and rollback on the target host, including correct behavior with unavailable or contradictory evidence.",
+          "evidence": []
+        },
+        {
+          "id": "deployment",
+          "status": "pending",
+          "requirement": "Define the permitted environment, workload and costs. Verify availability, latency and accessible fallback in that environment.",
+          "evidence": []
+        },
+        {
+          "id": "operator_acceptance",
+          "status": "pending",
+          "requirement": "Document escalation responsibilities, incident procedures and a dated decision from an authorized domain operator.",
+          "evidence": []
+        }
+      ]
     }
   ],
   "inventory": {
-    "system_count": 14,
-    "accessible_owned_repository_count": 9,
+    "system_count": 15,
+    "accessible_owned_repository_count": 11,
     "demo_variant_count": 2,
     "demo_group_id": "rag-recruiter-demos",
     "demo_variants": [
@@ -601,6 +640,8 @@
     "paused_references": [
       "Reflexion (unfinished reference)"
     ],
-    "interpretation": "14 systems plus two related presentation variants; the variants share one release-gate group. Repository count is not system count."
+    "interpretation": "15 systems including the HumanityLoop research pilot, plus two related RAG demo variants sharing one gate group. Ten project repositories and one profile repository are accessible. The dated nine-repository execution baseline is unchanged.",
+    "project_repository_count": 10,
+    "profile_repository_count": 1
   }
 }

@@ -86,7 +86,8 @@ async function waitForPublication(base) {
       }
     }
     await page.goto(new URL('portfolio.html', base).href);
-    assert.equal(await page.locator('.portfolio-project-grid > article').count(), 16);
+    assert.equal(await page.locator('.portfolio-project-grid > article').count(), 17);
+    assert.equal(await page.getByRole('link', { name: 'Audit the HumanityLoop results', exact: true }).getAttribute('href'), github + '/blob/main/portfolio_projects/humanityloop/README.md');
     await page.getByRole('link', { name: 'Open SourceGate demo', exact: true }).click();
     await page.getByRole('heading', { name: 'SourceGate', exact: true }).waitFor();
     assert.equal(new URL(page.url()).hash, '#sourcegate');

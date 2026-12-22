@@ -1,0 +1,6 @@
+task,rows,required,text_false_yes,text_missed,checked_false_yes,checked_missed
+seat,40,16,12,0,0,0
+gate,40,12,0,6,0,6
+shuttle,40,4,0,0,0,0
+departure,40,8,6,2,0,2
+stop,40,20,0,0,0,0

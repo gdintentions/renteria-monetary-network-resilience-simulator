@@ -1,5 +1,7 @@
 # Portfolio Validation Matrix
 
+**December 21 research addition** · [HumanityLoop](../portfolio_projects/humanityloop/VERIFICATION.md) measures policy agreement in 50 synthetic situations. The eight misses, paired-test limitations and need for independent validation are tracked separately from the four historical benchmarks.
+
 **Original benchmark table:** October 3, 2026. Evidence navigation refreshed October 27, 2026 Pacific.
 
 The table below preserves the original benchmark rather than silently replacing historical failures. For current follow-up results, read the [October 9 report](evaluations/VALIDATION_FOLLOWUP_2026-10-09.md): Monetary covers four retrospective windows (2/4 wins against persistence), ArgusLoop has a 5/5 actual scripted GUI run with the earlier 3/5 failure retained, and EvidenceWeave normalization changed zero outcomes. For Governed RAG, the [October 14 comparison](https://github.com/gdintentions/enterprise-ai-chatbot-governed-rag/blob/main/docs/evaluations/RETRIEVAL_COMPARISON_2026-10-14.md) adds lexical fusion/reranking on the previously inspected NFCorpus set. See the [refreshed recruiter snapshot](PORTFOLIO_PROJECT_SNAPSHOTS.md#enterprise-ai-chatbot--governed-rag) for current core tests and dependency remediation. These follow-ups do not close independent production gates.

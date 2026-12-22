@@ -1,5 +1,9 @@
 # Renteria AI Systems Portfolio — Recruiter Project Snapshots
 
+## HumanityLoop Research · December 21, 2026
+
+[Project 15](../portfolio_projects/humanityloop/README.md) compares a text classifier with explicit checks of evidence and authority. The public Python audit shows how a 96% overall policy match can hide six missed gate openings. The full 3D simulation and individual records are private. [Current inventory and evidence](CURRENT_EVIDENCE_2026-12-21.md).
+
 This page gives recruiters and reviewers a public, non-sensitive overview of projects whose working source repositories are currently private. It is intentionally factual: capabilities listed here are limited to behavior implemented in the corresponding repository and verified by its checked-in tests or documented demo boundaries.
 
 
@@ -9,9 +13,9 @@ This page gives recruiters and reviewers a public, non-sensitive overview of pro
 
 GitHub Actions standard Ubuntu 24.04 is the selected VM backend. Baseline workflows now support manual launch. Real local-model inference, full JEV end-to-end recovery and independent domain/answer-support validation remain open. Passing synthetic checks do not establish general accuracy or production readiness.
 
-## Current verification — November 20, 2026 Pacific
+## Historical verification — November 20, 2026 Pacific
 
-The [current evidence register](CURRENT_EVIDENCE_2026-11-20.md) covers **14 systems plus two related RAG demo variants in nine accessible owned repositories**. JEV is one system; the RAG Guardrails lab is an extension, not an additional system. The [machine-readable release gates](RELEASE_GATES.json) now include JEV with all five organizational/production gates pending.
+The [November 20 register](CURRENT_EVIDENCE_2026-11-20.md) covers **14 systems plus two related RAG demo variants in nine accessible owned repositories**. JEV is one system; the RAG Guardrails lab is an extension, not an additional system. The [machine-readable release gates](RELEASE_GATES.json) now include JEV with all five organizational/production gates pending.
 
 The RAG OpenTelemetry service pin is corrected from 1.45.1 to 1.45.2 in [merged PR #21](https://github.com/gdintentions/enterprise-ai-chatbot-governed-rag/pull/21). Fresh candidate verification passed **125 tests on each of Python 3.11 and 3.12**, zero failures/errors/skips, with one existing warning; the exact-pin audit reported **zero known vulnerabilities across fourteen pins**, and the confined synthetic container smoke passed. [The current register](CURRENT_EVIDENCE_2026-11-20.md#governed-rag-dependency-revalidation) links exact revisions, run IDs and the final-head reruns. The [failed November 16 audit](https://github.com/gdintentions/enterprise-ai-chatbot-governed-rag/actions/runs/43931212837) remains preserved. This is bounded dependency/compatibility evidence, not independent policy or production certification.
 

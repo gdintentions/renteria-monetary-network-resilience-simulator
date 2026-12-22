@@ -88,6 +88,10 @@ adjudication and measured reviewer effort are **not yet collected**. Conflict an
 injection coverage is synthetic. Deployment/load/recovery, observed user workflow,
 organization-owned validation and operator acceptance remain open gates.
 
+## Related experiment in transit decisions
+
+[HumanityLoop](../portfolio_projects/humanityloop/README.md) uses the public miniature’s cosine function to match a known task to a policy. Two records can match the same departure policy and disagree about the time. In the pilot, SourceGate blocked six such confirmations. This measures behavior with supplied evidence and leaves the retrieval and abstention results above unchanged.
+
 ## Reproduce or inspect
 
 - Public component workflow: [source update and withdrawal tutorial](SOURCE_LIFECYCLE_TUTORIAL.md).

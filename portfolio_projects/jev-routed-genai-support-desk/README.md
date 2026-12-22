@@ -87,6 +87,8 @@ For the independent review, report final-route accuracy, required-handoff recall
 
 ## 7. Portfolio placement
 
+[HumanityLoop](../humanityloop/README.md) separates preparing an answer from permission to share it. Its simulated shuttle request uses JEV’s recipient-scope check alongside consent and channel checks. The preview stays held. No real message is sent, and this example supplies no end-to-end JEV acceptance evidence.
+
 This specification is indexed in [Start Here](../../START_HERE.md#project-map) and the [recruiter snapshots](../../docs/PORTFOLIO_PROJECT_SNAPSHOTS.md#project-specifications). The [validation queue](../../docs/VALIDATION_NEXT_SESSION_2026-11-06.md#november-12-2026-pacific--jev-support-desk) records the open JEV work. The November 7 evidence register is the historical inventory for that date.
 
 [Open the recruiter browser demo](https://gdintentions.github.io/renteria-monetary-network-resilience-simulator/jev-support-desk/) to inspect six recorded synthetic scenarios from the offline prototype. Each shows the routing outcome, customer-facing text, and available evidence. The examples run as a static walkthrough in the browser.
