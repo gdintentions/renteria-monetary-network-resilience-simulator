@@ -10,6 +10,8 @@
 This is the **public, bounded engineering portfolio**. Recruiters can inspect actual source, run tests and explore browser demos without receiving access to the original private development repositories. The materials are intentionally synthetic and educational; the public source is not a mirror of the private applications.
 
 
+**HumanityLoop · December 21, 2026.** [Audit a synthetic transit study](portfolio_projects/humanityloop/README.md) with five task totals and six offline tests. The trained models, case records and 3D lab stay private.
+
 ## Current VM evidence — 2026-12-10
 
 **22 successful workflows across all nine repositories**, with bounded coverage for the seven nested components. [Verified counts, public receipts, limitations and VM launch instructions](docs/evaluations/PORTFOLIO_BASELINE_2026-12-10.md). This successor register updates older execution-status statements while preserving historical evaluations and failures.

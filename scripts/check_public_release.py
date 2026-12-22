@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_DIRS = (
+    "portfolio_projects/humanityloop",
     "demo_safe/governed-rag",
     "demo_safe/governed-rag-model-lab",
     "portfolio_projects/renteria-tracelens",
@@ -33,6 +34,7 @@ PUBLIC_FILES = (
     "hosted_demo/app.js",
 )
 SOURCE_ENTRYPOINTS = (
+    "portfolio_projects/humanityloop/audit.py",
     "demo_safe/governed-rag/demo.py",
     "portfolio_projects/renteria-tracelens/tracelens.py",
     "portfolio_projects/renteria-tracelens/test_tracelens.py",
@@ -41,7 +43,7 @@ SOURCE_ENTRYPOINTS = (
     "portfolio_projects/renteria-sourcegate/sourcegate.py",
     "portfolio_projects/renteria-sourcegate/test_sourcegate.py",
 )
-EXTENSIONS = {".py", ".js", ".json", ".md", ".html", ".toml", ".txt", ".yml", ".yaml"}
+EXTENSIONS = {".csv", ".py", ".js", ".json", ".md", ".html", ".toml", ".txt", ".yml", ".yaml"}
 MAX_TEXT_BYTES = 1_000_000
 
 CREDENTIAL_SIGNATURES = (
@@ -114,7 +116,7 @@ def main() -> int:
         for finding in findings:
             print(f"- {finding}", file=sys.stderr)
         return 1
-    print(f"Public source check: PASS ({checked} scoped text files, 7 entrypoints, 9 demo links)")
+    print(f"Public source check: PASS ({checked} scoped text files, {len(SOURCE_ENTRYPOINTS)} entrypoints, 9 demo links)")
     print("Scope only: historical secrets, dependencies, private content and live security require separate review.")
     return 0
 

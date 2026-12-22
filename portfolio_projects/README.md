@@ -1,5 +1,7 @@
 # Portfolio Projects
 
+**New research project** · [HumanityLoop](humanityloop/README.md) examines early approvals and missed assistance in a synthetic transit simulation. [Check the totals offline](humanityloop/VERIFICATION.md).
+
 This directory contains self-contained recruiter-safe project snapshots that extend the public Renteria AI Systems Portfolio.
 
 - [Renteria ArgusLoop](renteria-argusloop/README.md) — safety-first vision-powered desktop automation with typed actions, deterministic policy gates, audit logs, threat modeling, tests, and benchmark reporting.
